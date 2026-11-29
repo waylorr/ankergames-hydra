@@ -1,6 +1,6 @@
 # Juegos pendientes
 
-Fuente: 1240 juegos con enlace. Desactualizados: 1064. Sin enlace: 1033.
+Fuente: 1242 juegos con enlace. Desactualizados: 1062. Sin enlace: 1033.
 
 Para poner al día un juego: abre su página, copia el enlace de descarga,
 y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
@@ -11,8 +11,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"muse-dash":{"titulo":"Muse Dash - V 6.9.0 / Build 26811120","fecha":"2026-11-28T13:34:55Z","tamano":"4.3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Left 4 Dead - Build 26742518](https://ankergames.net/game/left-4-dead) — en la fuente: Left 4 Dead – Build 23097462
   `"left-4-dead":{"titulo":"Left 4 Dead - Build 26742518","fecha":"2026-11-28T12:05:25Z","tamano":"7.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Arma Reforger - V 1.9.0.42 / Build 26639613](https://ankergames.net/game/arma-reforger) — en la fuente: Arma Reforger – V 1.8.0.13 / Build 24903726
-  `"arma-reforger":{"titulo":"Arma Reforger - V 1.9.0.42 / Build 26639613","fecha":"2026-11-28T11:50:50Z","tamano":"28.3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Wild West Pioneers - Build 26892344](https://ankergames.net/game/wild-west-pioneers) — en la fuente: Wild West Pioneers – Build 26277516
   `"wild-west-pioneers":{"titulo":"Wild West Pioneers - Build 26892344","fecha":"2026-11-28T11:17:38Z","tamano":"7.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Warhammer 40,000: Space Marine 2 - V 16.0 / Build 26944055](https://ankergames.net/game/warhammer-40-000-space-marine-2) — en la fuente: Warhammer 40,000: Space Marine 2 – V 14.0 / Build 24428359
@@ -81,8 +79,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"zed-zone":{"titulo":"ZED ZONE - V 1.0.23 / Build 26956485","fecha":"2026-11-27T10:57:08Z","tamano":"0.5 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Shadows of Doubt - Build 26483926](https://ankergames.net/game/shadows-of-doubt) — en la fuente: Shadows of Doubt – V 42.04 / Build 24616330
   `"shadows-of-doubt":{"titulo":"Shadows of Doubt - Build 26483926","fecha":"2026-11-27T10:56:52Z","tamano":"0.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [DREADMOOR - V 0.4.51 / Build 26963216](https://ankergames.net/game/dreadmoor) — en la fuente: DREADMOOR – V 0.4.44 / Build 26670657
-  `"dreadmoor":{"titulo":"DREADMOOR - V 0.4.51 / Build 26963216","fecha":"2026-11-27T10:56:19Z","tamano":"5.9 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Car Dealer Simulator - V 0.1.0.0 5272 / Build 26947668](https://ankergames.net/game/car-dealer-simulator) — en la fuente: Car Dealer Simulator – V 0.1.0.0 5272 / Build 25230911
   `"car-dealer-simulator":{"titulo":"Car Dealer Simulator - V 0.1.0.0 5272 / Build 26947668","fecha":"2026-11-27T10:55:28Z","tamano":"19.5 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [For The King II - V 1.15.19 / Build 26878168](https://ankergames.net/game/for-the-king-ii) — en la fuente: For The King II – V 1.14.7 / Build 25263415
@@ -2138,6 +2134,10 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
 
 ## Sin enlace en la fuente
 
+- [BONEWORKS - Build 6051516](https://ankergames.net/game/boneworks)
+  `"boneworks":{"titulo":"BONEWORKS - Build 6051516","fecha":"2026-11-29T01:30:00Z","tamano":"7.9 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Empyrion - Galactic Survival - V 1.20.1 / Build 26660152](https://ankergames.net/game/empyrion-galactic-survival)
+  `"empyrion-galactic-survival":{"titulo":"Empyrion - Galactic Survival - V 1.20.1 / Build 26660152","fecha":"2026-11-29T01:00:00Z","tamano":"13.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [FreshWomen - Season 3 - Build 26947770](https://ankergames.net/game/freshwomen-season-3)
   `"freshwomen-season-3":{"titulo":"FreshWomen - Season 3 - Build 26947770","fecha":"2026-11-28T12:05:35Z","tamano":"41.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Vacation Cafe Simulator - V 1.1 / Build 26968829](https://ankergames.net/game/vacation-cafe-simulator)
@@ -2172,8 +2172,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"half-life-alyx":{"titulo":"Half-Life: Alyx - Build 26446291","fecha":"2026-11-28T08:59:57Z","tamano":"59.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Anime Shop Simulator - V 1.1.2 / Build 26978144](https://ankergames.net/game/anime-shop-simulator)
   `"anime-shop-simulator":{"titulo":"Anime Shop Simulator - V 1.1.2 / Build 26978144","fecha":"2026-11-28T08:54:39Z","tamano":"1.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [MONOMOON - V 1.0.29 / Build 26982845](https://ankergames.net/game/monomoon)
-  `"monomoon":{"titulo":"MONOMOON - V 1.0.29 / Build 26982845","fecha":"2026-11-28T07:53:37Z","tamano":"0.3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Road Rash: 30th Anniversary Edition - Build 26105967](https://ankergames.net/game/road-rash-30th-anniversary-edition)
   `"road-rash-30th-anniversary-edition":{"titulo":"Road Rash: 30th Anniversary Edition - Build 26105967","fecha":"2026-11-28T05:32:25Z","tamano":"3.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Ghost Trick: Phantom Detective - Build 11038113](https://ankergames.net/game/ghost-trick-phantom-detective)
@@ -2182,8 +2180,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"pico-park":{"titulo":"PICO PARK - Build 26070852","fecha":"2026-11-28T02:27:43Z","tamano":"0.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Riders Republic - V 1.30.0 / Build 21100562](https://ankergames.net/game/riders-republic)
   `"riders-republic":{"titulo":"Riders Republic - V 1.30.0 / Build 21100562","fecha":"2026-11-28T02:27:19Z","tamano":"28.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Aragami - V 01.09 / Build 20758003](https://ankergames.net/game/aragami)
-  `"aragami":{"titulo":"Aragami - V 01.09 / Build 20758003","fecha":"2026-11-28T02:00:00Z","tamano":"3.4 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Playrooms - V 1.0.2 / Build 26705387](https://ankergames.net/game/playrooms)
   `"playrooms":{"titulo":"Playrooms - V 1.0.2 / Build 26705387","fecha":"2026-11-28T01:30:00Z","tamano":"3.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [OUTRIDERS - V 1.24.0.0 / Build 9346108](https://ankergames.net/game/outriders)

@@ -2,6 +2,42 @@
   "name": "AnkerGames (al día)",
   "downloads": [
     {
+      "title": "MONOMOON – V 1.0.29 / Build 26982845",
+      "uris": [
+        "https://datanodes.to/ynve5aimtj4k/MONOMOON-AnkerGames.zip"
+      ],
+      "uploadDate": "2026-11-28T16:02:00Z",
+      "fileSize": "276.5 MB",
+      "descriptionHtml": "<a href=\"https://ankergames.net/game/monomoon\">Website with instructions for launching the game</a>"
+    },
+    {
+      "title": "Arma Reforger – V 1.9.0.42 / Build 26639613",
+      "uris": [
+        "https://datanodes.to/rwp551ngg6kl/Arma-Reforger-AnkerGames.zip"
+      ],
+      "uploadDate": "2026-11-28T15:56:00Z",
+      "fileSize": "28.3 GB",
+      "descriptionHtml": "<a href=\"https://ankergames.net/game/arma-reforger\">Website with instructions for launching the game</a>"
+    },
+    {
+      "title": "DREADMOOR – V 0.4.51 / Build 26963216",
+      "uris": [
+        "https://datanodes.to/88ub0kon53t8/DREADMOOR.rar"
+      ],
+      "uploadDate": "2026-11-28T10:19:00Z",
+      "fileSize": "6.0 GB",
+      "descriptionHtml": "<a href=\"https://ankergames.net/game/dreadmoor\">Website with instructions for launching the game</a>"
+    },
+    {
+      "title": "Aragami – V 01.09 / Build 20758003",
+      "uris": [
+        "https://datanodes.to/5jwxepqf1m4v/Aragami-AnkerGames.zip"
+      ],
+      "uploadDate": "2026-11-28T08:44:00Z",
+      "fileSize": "3.4 GB",
+      "descriptionHtml": "<a href=\"https://ankergames.net/game/aragami\">Website with instructions for launching the game</a>"
+    },
+    {
       "title": "World War Z – Build 26809900",
       "uris": [
         "https://datanodes.to/tfba18op2mdy/World-War-Z-AnkerGames.zip"
@@ -369,15 +405,6 @@
       "uploadDate": "2026-11-16T16:08:00Z",
       "fileSize": "1.5 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/deadly-days-roadtrip\">Website with instructions for launching the game</a>"
-    },
-    {
-      "title": "DREADMOOR – V 0.4.44 / Build 26670657",
-      "uris": [
-        "https://datanodes.to/zcuilf3dj195/DREADMOOR-AnkerGames.zip"
-      ],
-      "uploadDate": "2026-11-16T15:55:00Z",
-      "fileSize": "5.9 GB",
-      "descriptionHtml": "<a href=\"https://ankergames.net/game/dreadmoor\">Website with instructions for launching the game</a>"
     },
     {
       "title": "Warhammer 40,000: Boltgun 2 – V 1.4.0.0+812 / Build 26378813",
@@ -3033,15 +3060,6 @@
       "uploadDate": "2026-09-06T00:40:00Z",
       "fileSize": "167 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/mortal-kombat-1\">Website with instructions for launching the game</a>"
-    },
-    {
-      "title": "Arma Reforger – V 1.8.0.13 / Build 24903726",
-      "uris": [
-        "https://datanodes.to/rwp551ngg6kl/Arma-Reforger-AnkerGames.zip"
-      ],
-      "uploadDate": "2026-09-05T16:14:00Z",
-      "fileSize": "26 GB",
-      "descriptionHtml": "<a href=\"https://ankergames.net/game/arma-reforger\">Website with instructions for launching the game</a>"
     },
     {
       "title": "Demonologist – V 2.2.1 / Build 25123233",

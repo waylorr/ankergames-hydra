@@ -1139,6 +1139,11 @@
   "titulo": "BONELAB VR - Build 16240753",
   "tamano": "9.6 GB"
  },
+ "boneworks": {
+  "lastmod": "2026-11-29T01:30:00Z",
+  "titulo": "BONEWORKS - Build 6051516",
+  "tamano": "7.9 GB"
+ },
  "bookshop-simulator": {
   "lastmod": "2026-10-21T07:23:29Z",
   "titulo": "Bookshop Simulator - V 1.2.1262 / Build 25948618",
@@ -3073,6 +3078,11 @@
   "lastmod": "2026-11-20T02:00:00Z",
   "titulo": "Empires of the Undergrowth - V 1.000022 / Build 26412732",
   "tamano": "7.6 GB"
+ },
+ "empyrion-galactic-survival": {
+  "lastmod": "2026-11-29T01:00:00Z",
+  "titulo": "Empyrion - Galactic Survival - V 1.20.1 / Build 26660152",
+  "tamano": "13.2 GB"
  },
  "endacopia": {
   "lastmod": "2026-08-08T06:55:28Z",
