@@ -7,6 +7,8 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
 
 ## Con versión antigua en la fuente
 
+- [Dune: Spice Wars - V 2.2.8.33028 / Build 26892463](https://ankergames.net/game/dune-spice-wars) — en la fuente: Dune: Spice Wars – V 2.2.8.33024 / Build 26131664
+  `"dune-spice-wars":{"titulo":"Dune: Spice Wars - V 2.2.8.33028 / Build 26892463","fecha":"2026-11-29T18:20:51Z","tamano":"2.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Car Dealer Simulator - V 0.1.0.0 5272 / Build 26974866](https://ankergames.net/game/car-dealer-simulator) — en la fuente: Car Dealer Simulator – V 0.1.0.0 5272 / Build 25230911
   `"car-dealer-simulator":{"titulo":"Car Dealer Simulator - V 0.1.0.0 5272 / Build 26974866","fecha":"2026-11-29T17:43:49Z","tamano":"19.5 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Groundwork Simulator - V 0.1.4.7 / Build 27012665](https://ankergames.net/game/groundwork-simulator) — en la fuente: Groundwork Simulator – V 0.1.2.1 / Build 26203509
@@ -707,8 +709,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"graveyard-keeper":{"titulo":"Graveyard Keeper - V 1.407 / Build 26588610","fecha":"2026-11-12T07:30:35Z","tamano":"0.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [The King is Watching - V 1.3.10 / Build 24662341](https://ankergames.net/game/the-king-is-watching) — en la fuente: The King is Watching – v 1.1.1 / Build 21134360
   `"the-king-is-watching":{"titulo":"The King is Watching - V 1.3.10 / Build 24662341","fecha":"2026-11-12T06:30:07Z","tamano":"0.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Dune: Spice Wars - V 2.2.8.33026 / Build 23250272](https://ankergames.net/game/dune-spice-wars) — en la fuente: Dune: Spice Wars – V 2.2.8.33024 / Build 26131664
-  `"dune-spice-wars":{"titulo":"Dune: Spice Wars - V 2.2.8.33026 / Build 23250272","fecha":"2026-11-12T05:36:39Z","tamano":"2.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [ASKA - V 1.48.0910261915 / Build 25834809](https://ankergames.net/game/aska) — en la fuente: ASKA – V 1.45.2109261844 / Build 25440748
   `"aska":{"titulo":"ASKA - V 1.48.0910261915 / Build 25834809","fecha":"2026-11-12T05:19:09Z","tamano":"4 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Cities Skylines II - V 1.6.4f1 / Build 26091248](https://ankergames.net/game/cities-skylines-ii) — en la fuente: Cities Skylines II – V 1.6.0f1 / Build 23700737
@@ -2134,6 +2134,8 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
 
 ## Sin enlace en la fuente
 
+- [HITMAN 3 World of Assassination - V 3.300 / Build 26758069](https://ankergames.net/game/hitman-3)
+  `"hitman-3":{"titulo":"HITMAN 3 World of Assassination - V 3.300 / Build 26758069","fecha":"2026-11-29T18:43:55Z","tamano":"78.3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Am I Nima - V 1.0.6 / Build 27003538](https://ankergames.net/game/am-i-nima)
   `"am-i-nima":{"titulo":"Am I Nima - V 1.0.6 / Build 27003538","fecha":"2026-11-29T17:17:07Z","tamano":"2.9 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [No Asteroids - V 1.0.10 / Build 26997599](https://ankergames.net/game/no-asteroids)
@@ -2732,8 +2734,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"call-of-duty-modern-warfare-3":{"titulo":"Call of Duty Modern Warfare 3 - Build 714198","fecha":"2026-11-14T10:31:05Z","tamano":"14 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Grand Theft Auto III - V 1.113.49697469 / Build 16390603](https://ankergames.net/game/grand-theft-auto-iii)
   `"grand-theft-auto-iii":{"titulo":"Grand Theft Auto III - V 1.113.49697469 / Build 16390603","fecha":"2026-11-14T10:31:05Z","tamano":"4.4 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [HITMAN 3 World of Assassination - V 3.290.1 / Build 251800](https://ankergames.net/game/hitman-3)
-  `"hitman-3":{"titulo":"HITMAN 3 World of Assassination - V 3.290.1 / Build 251800","fecha":"2026-11-14T10:31:05Z","tamano":"77.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Mortal Kombat X - V 0.306-05.126703.1 / Build 22112346](https://ankergames.net/game/mortal-kombat-x)
   `"mortal-kombat-x":{"titulo":"Mortal Kombat X - V 0.306-05.126703.1 / Build 22112346","fecha":"2026-11-14T10:31:05Z","tamano":"37.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Need for Speed Most Wanted - V 1.5.0.0 / Build 26437602](https://ankergames.net/game/need-for-speed-most-wanted)
