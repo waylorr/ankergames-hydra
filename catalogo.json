@@ -155,8 +155,8 @@
   "tamano": "7.0 GB"
  },
  "after-inc-revival": {
-  "lastmod": "2026-11-27T10:54:20Z",
-  "titulo": "After Inc: Revival - V 1.1.0.2 / Build 26951886",
+  "lastmod": "2026-12-03T08:51:51Z",
+  "titulo": "After Inc: Revival - V 1.1.0.3 / Build 27087668",
   "tamano": "0.8 GB"
  },
  "afterimage": {
@@ -894,6 +894,11 @@
   "titulo": "Bellwright - Build 24840601",
   "tamano": "21.9 GB"
  },
+ "ben-and-ed": {
+  "lastmod": "2026-12-03T01:30:00Z",
+  "titulo": "Ben and Ed - Build 1195046",
+  "tamano": "1.8 GB"
+ },
  "bendy-and-the-dark-revival": {
   "lastmod": "2026-11-11T10:20:28Z",
   "titulo": "Bendy and the Dark Revival - V 2.1.1 / Build 21101238",
@@ -1155,8 +1160,8 @@
   "tamano": "0.2 GB"
  },
  "bootstrap-island": {
-  "lastmod": "2026-11-18T09:03:50Z",
-  "titulo": "Bootstrap Island - Build 26698398",
+  "lastmod": "2026-12-03T09:14:58Z",
+  "titulo": "Bootstrap Island - Build 27030623",
   "tamano": "18 GB"
  },
  "bopl-battle": {
@@ -1240,8 +1245,8 @@
   "tamano": "8 GB"
  },
  "brotato": {
-  "lastmod": "2026-11-24T08:11:04Z",
-  "titulo": "Brotato - V 1.2.0.4 / Build 26865350",
+  "lastmod": "2026-12-03T08:32:31Z",
+  "titulo": "Brotato - V 1.2.0.5 / Build 27087826",
   "tamano": "0.3 GB"
  },
  "brothers-a-tale-of-two-sons": {
@@ -1455,9 +1460,9 @@
   "tamano": "20 GB"
  },
  "car-dealer-simulator": {
-  "lastmod": "2026-12-02T08:13:12Z",
-  "titulo": "Car Dealer Simulator - V 0.1.0.0 5272 / Build 27056825",
-  "tamano": "19.5 GB"
+  "lastmod": "2026-12-03T08:04:40Z",
+  "titulo": "Car Dealer Simulator - V 0.1.0.0 5272 / Build 27092765",
+  "tamano": "19.6 GB"
  },
  "car-dealership-simulator-2": {
   "lastmod": "2026-11-17T06:44:02Z",
@@ -1675,9 +1680,9 @@
   "tamano": "10.4 GB"
  },
  "cities-skylines-ii": {
-  "lastmod": "2026-11-12T05:13:29Z",
-  "titulo": "Cities Skylines II - V 1.6.4f1 / Build 26091248",
-  "tamano": "90.8 GB"
+  "lastmod": "2026-12-03T10:43:19Z",
+  "titulo": "Cities Skylines II - V 1.7.0f1 / Build 26983845",
+  "tamano": "94.5 GB"
  },
  "citizen-sleeper-2-starward-vector": {
   "lastmod": "2026-07-24T07:50:44Z",
@@ -1795,9 +1800,9 @@
   "tamano": "0.4 GB"
  },
  "colony-survival": {
-  "lastmod": "2026-09-16T07:23:35Z",
-  "titulo": "Colony Survival - V 0.18.0.10 / Build 25323781",
-  "tamano": "0.3 GB"
+  "lastmod": "2026-12-03T10:08:57Z",
+  "titulo": "Colony Survival - V 0.18.0.11 / Build 27086038",
+  "tamano": "0.2 GB"
  },
  "combolands-roguelike-citybuilder": {
   "lastmod": "2026-10-23T05:23:04Z",
@@ -1954,6 +1959,11 @@
   "titulo": "Crashlands 2 - V 1.3.11-rc.1 / Build 20229486",
   "tamano": "0.5 GB"
  },
+ "creature-kitchen": {
+  "lastmod": "2026-12-03T02:00:00Z",
+  "titulo": "Creature Kitchen - Build 27009439",
+  "tamano": "0.8 GB"
+ },
  "creatures-of-ava": {
   "lastmod": "2026-03-14T07:52:22Z",
   "titulo": "Creatures of Ava - V 20240925 / Build 25172482",
@@ -2085,9 +2095,9 @@
   "tamano": "1.8 GB"
  },
  "cuphead": {
-  "lastmod": "2026-11-14T10:31:17Z",
-  "titulo": "Cuphead - V 1.3.4 / Build 20243257",
-  "tamano": "4.6 GB"
+  "lastmod": "2026-12-03T10:31:35Z",
+  "titulo": "Cuphead - Build 20241530",
+  "tamano": "4.9 GB"
  },
  "cyberpunk-2077": {
   "lastmod": "2026-11-16T09:26:47Z",
@@ -2365,8 +2375,8 @@
   "tamano": "4.2 GB"
  },
  "deltarune": {
-  "lastmod": "2026-09-07T09:23:56Z",
-  "titulo": "DELTARUNE - V 23 / Build 22603404",
+  "lastmod": "2026-12-03T07:04:31Z",
+  "titulo": "DELTARUNE - V 23 / Build 24484059",
   "tamano": "0.8 GB"
  },
  "democracy-4": {
@@ -2870,9 +2880,9 @@
   "tamano": "10.6 GB"
  },
  "drug-dealer-simulator-2": {
-  "lastmod": "2026-11-27T09:31:02Z",
-  "titulo": "Drug Dealer Simulator 2 - V 1.1.36 / Build 23009320",
-  "tamano": "16.2 GB"
+  "lastmod": "2026-12-03T09:58:40Z",
+  "titulo": "Drug Dealer Simulator 2 - V 1.2.1 / Build 27074167",
+  "tamano": "16.1 GB"
  },
  "drug-lord-tycoon": {
   "lastmod": "2026-05-08T10:21:01Z",
@@ -3365,8 +3375,8 @@
   "tamano": "3.0 GB"
  },
  "farlands": {
-  "lastmod": "2026-10-29T09:01:35Z",
-  "titulo": "Farlands - V 1.2.1 / Build 21922474",
+  "lastmod": "2026-12-03T10:00:30Z",
+  "titulo": "Farlands - V 1.3.0 / Build 27089072",
   "tamano": "0.3 GB"
  },
  "farm-feast": {
@@ -3630,8 +3640,8 @@
   "tamano": "1.2 GB"
  },
  "find-the-needle": {
-  "lastmod": "2026-12-01T09:01:03Z",
-  "titulo": "Find The Needle - V 19.9 / Build 27043574",
+  "lastmod": "2026-12-03T07:42:03Z",
+  "titulo": "Find The Needle - V 19.11 / Build 27084336",
   "tamano": "2.1 GB"
  },
  "finding-frankie": {
@@ -3750,9 +3760,9 @@
   "tamano": "4.6 GB"
  },
  "football-life-simulator": {
-  "lastmod": "2026-11-28T10:53:10Z",
-  "titulo": "Football Life Simulator - V 1.2.1 / Build 26974001",
-  "tamano": "4.7 GB"
+  "lastmod": "2026-12-03T11:16:29Z",
+  "titulo": "Football Life Simulator - V 1.3.0 / Build 27095438",
+  "tamano": "4.9 GB"
  },
  "for-the-king-ii": {
   "lastmod": "2026-11-27T10:54:34Z",
@@ -4295,8 +4305,8 @@
   "tamano": "18.9 GB"
  },
  "groundwork-simulator": {
-  "lastmod": "2026-12-01T07:26:46Z",
-  "titulo": "Groundwork Simulator - V 0.1.4.8 / Build 27038226",
+  "lastmod": "2026-12-03T11:16:30Z",
+  "titulo": "Groundwork Simulator - V 0.1.4.9 / Build 27111448",
   "tamano": "8.3 GB"
  },
  "gtfo": {
@@ -4395,9 +4405,9 @@
   "tamano": "31 GB"
  },
  "halls-of-torment": {
-  "lastmod": "2026-10-30T09:56:16Z",
-  "titulo": "Halls of Torment - Build 26295339",
-  "tamano": "0.9 GB"
+  "lastmod": "2026-12-03T09:24:01Z",
+  "titulo": "Halls of Torment - V 2026-12-2 / Build 27084473",
+  "tamano": "1.0 GB"
  },
  "halo-campaign-evolved": {
   "lastmod": "2026-09-03T09:17:04Z",
@@ -4645,9 +4655,9 @@
   "tamano": "1.4 GB"
  },
  "horsey-game": {
-  "lastmod": "2026-11-14T10:31:09Z",
-  "titulo": "Horsey Game - Build 23259279",
-  "tamano": "0.2 GB"
+  "lastmod": "2026-12-03T09:57:05Z",
+  "titulo": "Horsey Game - Build 27098912",
+  "tamano": "0.1 GB"
  },
  "hot-dogs-horseshoes-hand-grenades": {
   "lastmod": "2026-08-29T07:48:35Z",
@@ -4710,8 +4720,8 @@
   "tamano": "0.2 GB"
  },
  "how-they-built-the-pyramids": {
-  "lastmod": "2026-11-21T08:32:41Z",
-  "titulo": "How They Built the Pyramids - V 0.43.0 / Build 26807962",
+  "lastmod": "2026-12-03T08:00:34Z",
+  "titulo": "How They Built the Pyramids - V 0.44.0 / Build 27091805",
   "tamano": "0.4 GB"
  },
  "how-to-fish": {
@@ -4955,9 +4965,9 @@
   "tamano": "0.2 GB"
  },
  "iron-nest-heavy-turret-simulator": {
-  "lastmod": "2026-11-02T10:12:13Z",
-  "titulo": "IRON NEST: Heavy Turret Simulator - Build 26352746",
-  "tamano": "1.5 GB"
+  "lastmod": "2026-12-03T08:57:17Z",
+  "titulo": "IRON NEST: Heavy Turret Simulator - Build 27094988",
+  "tamano": "1.7 GB"
  },
  "is-this-seat-taken": {
   "lastmod": "2026-03-09T08:11:00Z",
@@ -5090,8 +5100,8 @@
   "tamano": "0.7 GB"
  },
  "just-volleyball": {
-  "lastmod": "2026-12-02T10:22:40Z",
-  "titulo": "just volleyball - V 1.0.5 / Build 27080244",
+  "lastmod": "2026-12-03T09:15:38Z",
+  "titulo": "just volleyball - V 1.0.6 / Build 27107395",
   "tamano": "0.2 GB"
  },
  "katamari-damacy-reroll": {
@@ -5160,9 +5170,9 @@
   "tamano": "3.7 GB"
  },
  "killer-bean": {
-  "lastmod": "2026-11-27T10:31:10Z",
-  "titulo": "Killer Bean - V 0077b / Build 26943300",
-  "tamano": "9.7 GB"
+  "lastmod": "2026-12-03T10:23:58Z",
+  "titulo": "Killer Bean - V 0.100 / Build 27108698",
+  "tamano": "9.8 GB"
  },
  "killer-frequency": {
   "lastmod": "2026-06-14T00:00:00Z",
@@ -5250,9 +5260,9 @@
   "tamano": "1.0 GB"
  },
  "kingdom-two-crowns": {
-  "lastmod": "2026-12-02T10:28:27Z",
-  "titulo": "Kingdom Two Crowns - V 2.4.6 / Build 27034819",
-  "tamano": "4.0 GB"
+  "lastmod": "2026-12-03T11:06:53Z",
+  "titulo": "Kingdom Two Crowns - V 2.4.7 / Build 27089399",
+  "tamano": "3.6 GB"
  },
  "kingdoms-of-amalur-re-reckoning": {
   "lastmod": "2026-07-30T01:00:00Z",
@@ -5290,8 +5300,8 @@
   "tamano": "11.3 GB"
  },
  "korridor": {
-  "lastmod": "2026-12-02T08:13:55Z",
-  "titulo": "KORRIDOR - V 1.0.14 / Build 27062768",
+  "lastmod": "2026-12-03T10:37:40Z",
+  "titulo": "KORRIDOR - V 1.0.14 / Build 27083906",
   "tamano": "0.8 GB"
  },
  "kotama-and-academy-citadel": {
@@ -6280,8 +6290,8 @@
   "tamano": "10.1 GB"
  },
  "monomoon": {
-  "lastmod": "2026-11-28T07:53:37Z",
-  "titulo": "MONOMOON - V 1.0.29 / Build 26982845",
+  "lastmod": "2026-12-03T07:39:49Z",
+  "titulo": "MONOMOON - V 1.0.33 / Build 27098399",
   "tamano": "0.3 GB"
  },
  "monster-hunter-rise": {
@@ -6320,8 +6330,8 @@
   "tamano": "1.6 GB"
  },
  "moon-sweepers": {
-  "lastmod": "2026-11-17T07:15:03Z",
-  "titulo": "Moon Sweepers - V 1.0.6 / Build 26682829",
+  "lastmod": "2026-12-03T10:26:32Z",
+  "titulo": "Moon Sweepers - V 1.0.7 / Build 27085255",
   "tamano": "0.6 GB"
  },
  "moonlight-peaks": {
@@ -6460,8 +6470,8 @@
   "tamano": "2.2 GB"
  },
  "my-card-is-better-than-your-card": {
-  "lastmod": "2026-11-09T10:36:26Z",
-  "titulo": "My Card Is Better Than Your Card! - V 20261106.1 / Build 26318761",
+  "lastmod": "2026-12-03T08:50:11Z",
+  "titulo": "My Card Is Better Than Your Card! - Build 27086996",
   "tamano": "0.6 GB"
  },
  "my-friend-pedro": {
@@ -6710,8 +6720,8 @@
   "tamano": "14.4 GB"
  },
  "no-asteroids": {
-  "lastmod": "2026-12-02T08:27:01Z",
-  "titulo": "No Asteroids - V 1.0.13 / Build 27060457",
+  "lastmod": "2026-12-03T08:06:11Z",
+  "titulo": "No Asteroids - V 1.0.14 / Build 27092394",
   "tamano": "0.6 GB"
  },
  "no-i-m-not-a-human": {
@@ -7065,9 +7075,9 @@
   "tamano": "30.2 GB"
  },
  "panicore": {
-  "lastmod": "2026-09-07T11:10:30Z",
-  "titulo": "PANICORE - V 1.4.9 / Build 20229486",
-  "tamano": "16.8 GB"
+  "lastmod": "2026-12-03T11:30:39Z",
+  "titulo": "PANICORE - V 1.5.5 / Build 27036284",
+  "tamano": "16.9 GB"
  },
  "papa-s-freezeria-deluxe": {
   "lastmod": "2026-08-30T14:53:40Z",
@@ -7133,6 +7143,11 @@
   "lastmod": "2026-10-26T07:52:15Z",
   "titulo": "Pass the Fear - V 1.0.503 / Build 24834812",
   "tamano": "3.2 GB"
+ },
+ "passpartout-the-starving-artist": {
+  "lastmod": "2026-12-03T02:30:00Z",
+  "titulo": "Passpartout: The Starving Artist - Build 6370862",
+  "tamano": "0.5 GB"
  },
  "patapon-1-2-replay": {
   "lastmod": "2026-01-06T04:50:14Z",
@@ -7360,8 +7375,8 @@
   "tamano": "1.1 GB"
  },
  "police-chief-simulator": {
-  "lastmod": "2026-12-02T08:57:03Z",
-  "titulo": "Police Chief Simulator - V 4775 / Build 27056209",
+  "lastmod": "2026-12-03T08:58:02Z",
+  "titulo": "Police Chief Simulator - V 4777 / Build 27084582",
   "tamano": "15.8 GB"
  },
  "police-simulator-patrol-officers": {
@@ -7605,8 +7620,8 @@
   "tamano": "3.1 GB"
  },
  "railroads-online": {
-  "lastmod": "2026-11-30T05:19:41Z",
-  "titulo": "RAILROADS Online - V 1.1.0.0.0 / Build 26971486",
+  "lastmod": "2026-12-03T09:03:18Z",
+  "titulo": "RAILROADS Online - V 1.1.0.0.0 / Build 27087464",
   "tamano": "17.3 GB"
  },
  "rain-world": {
@@ -7725,9 +7740,9 @@
   "tamano": "86.1 GB"
  },
  "replaced": {
-  "lastmod": "2026-06-27T07:06:14Z",
-  "titulo": "REPLACED - Build 23920604",
-  "tamano": "4.0 GB"
+  "lastmod": "2026-12-03T09:34:41Z",
+  "titulo": "REPLACED - Build 27091570",
+  "tamano": "3.9 GB"
  },
  "reshine": {
   "lastmod": "2026-11-28T10:51:19Z",
@@ -8300,9 +8315,9 @@
   "tamano": "0.1 GB"
  },
  "sengoku-dynasty": {
-  "lastmod": "2026-11-27T05:24:04Z",
-  "titulo": "Sengoku Dynasty - V 1.2.3.0 / Build 24671611",
-  "tamano": "13.9 GB"
+  "lastmod": "2026-12-03T09:54:21Z",
+  "titulo": "Sengoku Dynasty - V 1.2.3.1 / Build 27090571",
+  "tamano": "13.8 GB"
  },
  "senua-s-saga-hellblade-ii": {
   "lastmod": "2026-03-12T16:54:43Z",
@@ -8910,8 +8925,8 @@
   "tamano": "9.8 GB"
  },
  "star-trucker": {
-  "lastmod": "2026-09-22T08:22:11Z",
-  "titulo": "Star Trucker - V 1.75.2.0 / Build 25172482",
+  "lastmod": "2026-12-03T08:42:54Z",
+  "titulo": "Star Trucker - V 1.76.0.0 / Build 26864670",
   "tamano": "5.1 GB"
  },
  "star-wars-battlefront-ii": {
@@ -9210,8 +9225,8 @@
   "tamano": "0.3 GB"
  },
  "super-fantasy-kingdom": {
-  "lastmod": "2026-12-01T09:25:05Z",
-  "titulo": "Super Fantasy Kingdom - V 0.8.071 / Build 27039786",
+  "lastmod": "2026-12-03T10:18:14Z",
+  "titulo": "Super Fantasy Kingdom - V 0.8.072 / Build 27111015",
   "tamano": "0.3 GB"
  },
  "super-meat-boy": {
@@ -9450,8 +9465,8 @@
   "tamano": "9.1 GB"
  },
  "tears-of-metal": {
-  "lastmod": "2026-12-02T07:57:58Z",
-  "titulo": "Tears of Metal - V 0.27.63090 / Build 27071288",
+  "lastmod": "2026-12-03T09:16:54Z",
+  "titulo": "Tears of Metal - V 0.28.63161 / Build 27094566",
   "tamano": "2.8 GB"
  },
  "teenage-mutant-ninja-turtles-shredder-s-revenge": {
@@ -9505,9 +9520,9 @@
   "tamano": "0.6 GB"
  },
  "terratech-legion": {
-  "lastmod": "2026-07-16T08:09:02Z",
-  "titulo": "TerraTech Legion - V 1.0.7 / Build 20243420",
-  "tamano": "2.7 GB"
+  "lastmod": "2026-12-03T10:10:50Z",
+  "titulo": "TerraTech Legion - V 1.1.0+6 / Build 26564510",
+  "tamano": "2.4 GB"
  },
  "test-drive-unlimited-solar-crown": {
   "lastmod": "2024-10-08T12:34:04Z",
@@ -9835,9 +9850,9 @@
   "tamano": "1.2 GB"
  },
  "the-last-caretaker": {
-  "lastmod": "2026-10-31T09:11:23Z",
-  "titulo": "The Last Caretaker - Build 25982825",
-  "tamano": "16.7 GB"
+  "lastmod": "2026-12-03T07:58:16Z",
+  "titulo": "The Last Caretaker - Build 27024100",
+  "tamano": "17.7 GB"
  },
  "the-last-faith": {
   "lastmod": "2026-07-30T10:49:57Z",
@@ -9860,8 +9875,8 @@
   "tamano": "1.8 GB"
  },
  "the-last-starship": {
-  "lastmod": "2026-10-28T10:10:23Z",
-  "titulo": "The Last Starship - V 27D / Build 26248622",
+  "lastmod": "2026-12-03T07:36:08Z",
+  "titulo": "The Last Starship - V 28A / Build 27031404",
   "tamano": "0.9 GB"
  },
  "the-legend-of-heroes-trails-beyond-the-horizon": {
@@ -10240,8 +10255,8 @@
   "tamano": "0.5 GB"
  },
  "thronefall": {
-  "lastmod": "2026-11-20T06:44:45Z",
-  "titulo": "Thronefall - V 2.16 / Build 26731534",
+  "lastmod": "2026-12-03T08:48:04Z",
+  "titulo": "Thronefall - V 2.17 / Build 26979178",
   "tamano": "0.5 GB"
  },
  "thymesia": {

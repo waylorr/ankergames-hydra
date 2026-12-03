@@ -2,6 +2,60 @@
   "name": "AnkerGames (al día)",
   "downloads": [
     {
+      "title": "PC Store Together – V 1.3.0 / Build 27037810",
+      "uris": [
+        "https://datanodes.to/dleru88pjdda/PC-Store-Together-AnkerGames.zip"
+      ],
+      "uploadDate": "2026-12-02T08:51:00Z",
+      "fileSize": "1.76 GB",
+      "descriptionHtml": "<a href=\"https://ankergames.net/game/pc-store-together\">Website with instructions for launching the game</a>"
+    },
+    {
+      "title": "Super Fantasy Kingdom – V 0.8.071 / Build 27039786",
+      "uris": [
+        "https://datanodes.to/9pp8pfd3mal0/Super-Fantasy-Kingdom-AnkerGames.zip"
+      ],
+      "uploadDate": "2026-12-02T08:44:00Z",
+      "fileSize": "286.7 MB",
+      "descriptionHtml": "<a href=\"https://ankergames.net/game/super-fantasy-kingdom\">Website with instructions for launching the game</a>"
+    },
+    {
+      "title": "DREADMOOR – V 0.4.52 / Build 27034350",
+      "uris": [
+        "https://datanodes.to/zcuilf3dj195/DREADMOOR-AnkerGames.zip"
+      ],
+      "uploadDate": "2026-12-02T08:38:00Z",
+      "fileSize": "5.89 GB",
+      "descriptionHtml": "<a href=\"https://ankergames.net/game/dreadmoor\">Website with instructions for launching the game</a>"
+    },
+    {
+      "title": "Shipping Store Simulator 2037 – V 1.0.7 / Build 26941524",
+      "uris": [
+        "https://datanodes.to/esce0sue2te4/Shipping-Store-Simulator-2037-AnkerGames.zip"
+      ],
+      "uploadDate": "2026-12-02T08:33:00Z",
+      "fileSize": "3.24 GB",
+      "descriptionHtml": "<a href=\"https://ankergames.net/game/shipping-store-simulator-2037\">Website with instructions for launching the game</a>"
+    },
+    {
+      "title": "Backyard Baseball – V 1.2.1.2 / Build 27043005",
+      "uris": [
+        "https://datanodes.to/bh7c8yybreg6/Backyard-Baseball-AnkerGames.zip"
+      ],
+      "uploadDate": "2026-12-02T08:29:00Z",
+      "fileSize": "4.91 GB",
+      "descriptionHtml": "<a href=\"https://ankergames.net/game/backyard-baseball\">Website with instructions for launching the game</a>"
+    },
+    {
+      "title": "UBOAT – V 2026.1 Patch 21 / Build 24913406",
+      "uris": [
+        "https://datanodes.to/k4ehbsmeimpm/UBOAT-AnkerGames.zip"
+      ],
+      "uploadDate": "2026-12-02T08:23:00Z",
+      "fileSize": "39.3 GB",
+      "descriptionHtml": "<a href=\"https://ankergames.net/game/uboat\">Website with instructions for launching the game</a>"
+    },
+    {
       "title": "Tiny Tina's Wonderlands – Build 10922058",
       "uris": [
         "https://datanodes.to/8g3jik61bsgk/Tiny-Tinas-Wonderlands-AnkerGames.zip"
@@ -65,15 +119,6 @@
       "descriptionHtml": "<a href=\"https://ankergames.net/game/arma-reforger\">Website with instructions for launching the game</a>"
     },
     {
-      "title": "DREADMOOR – V 0.4.51 / Build 26963216",
-      "uris": [
-        "https://datanodes.to/88ub0kon53t8/DREADMOOR.rar"
-      ],
-      "uploadDate": "2026-11-28T10:19:00Z",
-      "fileSize": "6.0 GB",
-      "descriptionHtml": "<a href=\"https://ankergames.net/game/dreadmoor\">Website with instructions for launching the game</a>"
-    },
-    {
       "title": "Aragami – V 01.09 / Build 20758003",
       "uris": [
         "https://datanodes.to/5jwxepqf1m4v/Aragami-AnkerGames.zip"
@@ -117,15 +162,6 @@
       "uploadDate": "2026-11-26T08:35:00Z",
       "fileSize": "28.51 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/aliens-fireteam-elite-2\">Website with instructions for launching the game</a>"
-    },
-    {
-      "title": "Super Fantasy Kingdom – V 0.8.069 / Build 26899461",
-      "uris": [
-        "https://datanodes.to/9pp8pfd3mal0/Super-Fantasy-Kingdom-AnkerGames.zip"
-      ],
-      "uploadDate": "2026-11-26T08:29:00Z",
-      "fileSize": "297 MB",
-      "descriptionHtml": "<a href=\"https://ankergames.net/game/super-fantasy-kingdom\">Website with instructions for launching the game</a>"
     },
     {
       "title": "Zombies Aren't Real – V 0.44.0 / Build 26799228",
@@ -423,15 +459,6 @@
       "uploadDate": "2026-11-17T08:35:00Z",
       "fileSize": "7.7 GB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/convrgence\">Website with instructions for launching the game</a>"
-    },
-    {
-      "title": "Shipping Store Simulator 2037 – V 1.0.5 / Build 26639406",
-      "uris": [
-        "https://datanodes.to/esce0sue2te4/Shipping-Store-Simulator-2037-AnkerGames.zip"
-      ],
-      "uploadDate": "2026-11-17T08:25:00Z",
-      "fileSize": "3.3 GB",
-      "descriptionHtml": "<a href=\"https://ankergames.net/game/shipping-store-simulator-2037\">Website with instructions for launching the game</a>"
     },
     {
       "title": "Deadly Days: Roadtrip – V 1.0.2 / Build 26669225",
@@ -4618,15 +4645,6 @@
       "uploadDate": "2026-07-27T05:15:00Z",
       "fileSize": "344.2 MB",
       "descriptionHtml": "<a href=\"https://ankergames.net/game/kingdom-rush-tower-defense\">Website with instructions for launching the game</a>"
-    },
-    {
-      "title": "Backyard Baseball – V 1.0.9.5 / Build 24375797",
-      "uris": [
-        "https://datanodes.to/bh7c8yybreg6/Backyard-Baseball-AnkerGames.zip"
-      ],
-      "uploadDate": "2026-07-25T13:09:00Z",
-      "fileSize": "5.2 GB",
-      "descriptionHtml": "<a href=\"https://ankergames.net/game/backyard-baseball\">Website with instructions for launching the game</a>"
     },
     {
       "title": "The First Berserker: Khazan – Build 22579715",
