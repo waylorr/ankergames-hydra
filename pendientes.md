@@ -1,12 +1,14 @@
 # Juegos pendientes
 
-Fuente: 1252 juegos con enlace. Desactualizados: 1074. Sin enlace: 1047.
+Fuente: 1252 juegos con enlace. Desactualizados: 1074. Sin enlace: 1048.
 
 Para poner al día un juego: abre su página, copia el enlace de descarga,
 y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
 
 ## Con versión antigua en la fuente
 
+- [Euro Truck Simulator 2 - V 1.62.3.3s / Build 26765198](https://ankergames.net/game/euro-truck-simulator-2) — en la fuente: Euro Truck Simulator 2 – V 1.61.1.9s / Build 25904183
+  `"euro-truck-simulator-2":{"titulo":"Euro Truck Simulator 2 - V 1.62.3.3s / Build 26765198","fecha":"2026-12-05T20:08:42Z","tamano":"38.3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [DEVOUR - V 1.0.4 / Build 26959840](https://ankergames.net/game/devour) — en la fuente: DEVOUR – V 6.0.34 / Build 25725702
   `"devour":{"titulo":"DEVOUR - V 1.0.4 / Build 26959840","fecha":"2026-12-05T12:16:28Z","tamano":"9.0 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Demonologist - V 2.4.1 / Build 27147810](https://ankergames.net/game/demonologist) — en la fuente: Demonologist – V 2.2.1 / Build 25123233
@@ -345,8 +347,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"bombanana":{"titulo":"BOMBANANA! - V 1.3.3 / Build 26954636","fecha":"2026-11-27T09:22:54Z","tamano":"0.4 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Ratatan - V 1.2.4 / Build 26580355](https://ankergames.net/game/ratatan) — en la fuente: Ratatan – v 0.7.11 / Build 21317614
   `"ratatan":{"titulo":"Ratatan - V 1.2.4 / Build 26580355","fecha":"2026-11-27T08:45:18Z","tamano":"1.5 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Euro Truck Simulator 2 - V 1.62.3.3s / Build 26765198](https://ankergames.net/game/euro-truck-simulator-2) — en la fuente: Euro Truck Simulator 2 – V 1.61.1.9s / Build 25904183
-  `"euro-truck-simulator-2":{"titulo":"Euro Truck Simulator 2 - V 1.62.3.3s / Build 26765198","fecha":"2026-11-27T07:03:34Z","tamano":"38.3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [R.E.P.O - V 0.5.4 / Build 26893562](https://ankergames.net/game/r-e-p-o) — en la fuente: R.E.P.O – V 0.4.1 / Build 23160180 + Co-Op
   `"r-e-p-o":{"titulo":"R.E.P.O - V 0.5.4 / Build 26893562","fecha":"2026-11-27T05:26:23Z","tamano":"0.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Age of Wonders 4 - V 1.017.004.127390 / Build 26731706](https://ankergames.net/game/age-of-wonders-4) — en la fuente: Age of Wonders 4 – V 1.015.005.123867 / Build 24199018
@@ -2158,8 +2158,10 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
 
 ## Sin enlace en la fuente
 
+- [SCRAPSCRAP - Build 27098453](https://ankergames.net/game/scrapscrap)
+  `"scrapscrap":{"titulo":"SCRAPSCRAP - Build 27098453","fecha":"2026-12-05T20:06:50Z","tamano":"1.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Grand Theft Auto VI - V 1.0.2.1](https://ankergames.net/game/grand-theft-auto-vi)
-  `"grand-theft-auto-vi":{"titulo":"Grand Theft Auto VI - V 1.0.2.1","fecha":"2026-12-05T13:18:18Z","tamano":"200 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+  `"grand-theft-auto-vi":{"titulo":"Grand Theft Auto VI - V 1.0.2.1","fecha":"2026-12-05T19:42:02Z","tamano":"200 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Solar Expanse - Space Exploration Manager - V 0.26.12.2.15 / Build 27091798](https://ankergames.net/game/solar-expanse-space-exploration-manager)
   `"solar-expanse-space-exploration-manager":{"titulo":"Solar Expanse - Space Exploration Manager - V 0.26.12.2.15 / Build 27091798","fecha":"2026-12-05T11:16:08Z","tamano":"1.5 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [No Asteroids - V 1.0.15 / Build 27142596](https://ankergames.net/game/no-asteroids)
