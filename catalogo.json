@@ -4235,7 +4235,7 @@
   "tamano": "94.8 GB"
  },
  "grand-theft-auto-vi": {
-  "lastmod": "2026-12-05T19:42:02Z",
+  "lastmod": "2026-12-06T03:42:11Z",
   "titulo": "Grand Theft Auto VI - V 1.0.2.1",
   "tamano": "200 GB"
  },
@@ -7243,6 +7243,11 @@
   "lastmod": "2026-12-05T06:29:01Z",
   "titulo": "PC Store Together - V 1.4.0 / Build 27149238",
   "tamano": "1.8 GB"
+ },
+ "pc-tycoon-2": {
+  "lastmod": "2026-12-06T01:30:00Z",
+  "titulo": "PC Tycoon 2 - V 1.2.10 / Build 26953348",
+  "tamano": "0.7 GB"
  },
  "peak": {
   "lastmod": "2026-11-10T07:42:09Z",
@@ -11228,6 +11233,11 @@
   "lastmod": "2026-10-16T09:30:28Z",
   "titulo": "Woodo - V 811 / Build 25780165",
   "tamano": "1.9 GB"
+ },
+ "workers-resources-soviet-republic": {
+  "lastmod": "2026-12-06T01:01:00Z",
+  "titulo": "Workers & Resources: Soviet Republic - V 1.2.0.9 / Build 26953348",
+  "tamano": "9.2 GB"
  },
  "world-of-horror": {
   "lastmod": "2026-11-12T08:22:11Z",

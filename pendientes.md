@@ -1,6 +1,6 @@
 # Juegos pendientes
 
-Fuente: 1252 juegos con enlace. Desactualizados: 1074. Sin enlace: 1048.
+Fuente: 1253 juegos con enlace. Desactualizados: 1074. Sin enlace: 1049.
 
 Para poner al día un juego: abre su página, copia el enlace de descarga,
 y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
@@ -2158,10 +2158,14 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
 
 ## Sin enlace en la fuente
 
+- [Grand Theft Auto VI - V 1.0.2.1](https://ankergames.net/game/grand-theft-auto-vi)
+  `"grand-theft-auto-vi":{"titulo":"Grand Theft Auto VI - V 1.0.2.1","fecha":"2026-12-06T03:42:11Z","tamano":"200 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [PC Tycoon 2 - V 1.2.10 / Build 26953348](https://ankergames.net/game/pc-tycoon-2)
+  `"pc-tycoon-2":{"titulo":"PC Tycoon 2 - V 1.2.10 / Build 26953348","fecha":"2026-12-06T01:30:00Z","tamano":"0.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Workers & Resources: Soviet Republic - V 1.2.0.9 / Build 26953348](https://ankergames.net/game/workers-resources-soviet-republic)
+  `"workers-resources-soviet-republic":{"titulo":"Workers & Resources: Soviet Republic - V 1.2.0.9 / Build 26953348","fecha":"2026-12-06T01:01:00Z","tamano":"9.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [SCRAPSCRAP - Build 27098453](https://ankergames.net/game/scrapscrap)
   `"scrapscrap":{"titulo":"SCRAPSCRAP - Build 27098453","fecha":"2026-12-05T20:06:50Z","tamano":"1.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Grand Theft Auto VI - V 1.0.2.1](https://ankergames.net/game/grand-theft-auto-vi)
-  `"grand-theft-auto-vi":{"titulo":"Grand Theft Auto VI - V 1.0.2.1","fecha":"2026-12-05T19:42:02Z","tamano":"200 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Solar Expanse - Space Exploration Manager - V 0.26.12.2.15 / Build 27091798](https://ankergames.net/game/solar-expanse-space-exploration-manager)
   `"solar-expanse-space-exploration-manager":{"titulo":"Solar Expanse - Space Exploration Manager - V 0.26.12.2.15 / Build 27091798","fecha":"2026-12-05T11:16:08Z","tamano":"1.5 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [No Asteroids - V 1.0.15 / Build 27142596](https://ankergames.net/game/no-asteroids)
@@ -2186,8 +2190,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"minecraft-dungeons-ii":{"titulo":"Minecraft Dungeons II - V 1.2.2.0 / Build 26808837","fecha":"2026-12-04T13:07:18Z","tamano":"9.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Rift of the NecroDancer - V 1.21.0 / Build 27070450](https://ankergames.net/game/rift-of-the-necrodancer)
   `"rift-of-the-necrodancer":{"titulo":"Rift of the NecroDancer - V 1.21.0 / Build 27070450","fecha":"2026-12-04T12:06:11Z","tamano":"4.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Dumpster Gang - V 1.0.0 / Build 27058657](https://ankergames.net/game/dumpster-gang)
-  `"dumpster-gang":{"titulo":"Dumpster Gang - V 1.0.0 / Build 27058657","fecha":"2026-12-04T11:54:44Z","tamano":"0.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Nivalis Nights - V 1.1.0058 / Build 27102718](https://ankergames.net/game/nivalis-nights)
   `"nivalis-nights":{"titulo":"Nivalis Nights - V 1.1.0058 / Build 27102718","fecha":"2026-12-04T11:18:32Z","tamano":"14.3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [The Witch's Bakery - Build 27118844](https://ankergames.net/game/the-witchs-bakery)
