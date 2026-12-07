@@ -1,12 +1,36 @@
 # Juegos pendientes
 
-Fuente: 1253 juegos con enlace. Desactualizados: 1073. Sin enlace: 1049.
+Fuente: 1253 juegos con enlace. Desactualizados: 1072. Sin enlace: 1050.
 
 Para poner al día un juego: abre su página, copia el enlace de descarga,
 y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
 
 ## Con versión antigua en la fuente
 
+- [Superhot VR - Build 25879649](https://ankergames.net/game/superhot-vr) — en la fuente: Superhot VR – Build 24491302
+  `"superhot-vr":{"titulo":"Superhot VR - Build 25879649","fecha":"2026-12-07T13:26:15Z","tamano":"0.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [SUPERHOT - Build 20299759](https://ankergames.net/game/superhot) — en la fuente: SUPERHOT – Build 12661657
+  `"superhot":{"titulo":"SUPERHOT - Build 20299759","fecha":"2026-12-07T13:24:34Z","tamano":"1.5 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Streamer Life Simulator 2 - Build 21799183](https://ankergames.net/game/streamer-life-simulator-2) — en la fuente: Streamer Life Simulator 2 – V 0.161 / Build 18763240
+  `"streamer-life-simulator-2":{"titulo":"Streamer Life Simulator 2 - Build 21799183","fecha":"2026-12-07T13:09:16Z","tamano":"2.9 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Valheim - V 1.0.32 / Build 27032906](https://ankergames.net/game/valheim) — en la fuente: Valheim – V 0.221.12 / Build 21981559
+  `"valheim":{"titulo":"Valheim - V 1.0.32 / Build 27032906","fecha":"2026-12-07T12:51:37Z","tamano":"4.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Grim Dawn - V 1.3.1.2 / Build 26655545](https://ankergames.net/game/grim-dawn-definitive-edition) — en la fuente: Grim Dawn – V 1.3.0.8 / Build 24825149
+  `"grim-dawn-definitive-edition":{"titulo":"Grim Dawn - V 1.3.1.2 / Build 26655545","fecha":"2026-12-07T12:40:57Z","tamano":"14 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [The Walking Dead - Build 244978](https://ankergames.net/game/the-walking-dead) — en la fuente: The Walking Dead – Build: 244978
+  `"the-walking-dead":{"titulo":"The Walking Dead - Build 244978","fecha":"2026-12-07T11:57:05Z","tamano":"4.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [ReStory: Chill Electronics Repairs - V 1.0.043r / Build 27032134](https://ankergames.net/game/restory-chill-electronics-repairs) — en la fuente: ReStory: Chill Electronics Repairs – V 1.0.033r / Build 26253677
+  `"restory-chill-electronics-repairs":{"titulo":"ReStory: Chill Electronics Repairs - V 1.0.043r / Build 27032134","fecha":"2026-12-07T11:12:10Z","tamano":"0.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Granny - V 1.3.5 / Build 26572705](https://ankergames.net/game/granny) — en la fuente: Granny – Build 21006637
+  `"granny":{"titulo":"Granny - V 1.3.5 / Build 26572705","fecha":"2026-12-07T10:16:58Z","tamano":"0.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Castlevania: Belmont's Curse - V 1.1.4 / Build 26485918](https://ankergames.net/game/castlevania-belmonts-curse) — en la fuente: Castlevania: Belmont's Curse – Build 25766122
+  `"castlevania-belmonts-curse":{"titulo":"Castlevania: Belmont's Curse - V 1.1.4 / Build 26485918","fecha":"2026-12-07T09:50:01Z","tamano":"6.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Well Dweller - V 9.30.2026 / Build 25633433](https://ankergames.net/game/well-dweller) — en la fuente: Well Dweller – V 9.30.2026 / Build 25633433)
+  `"well-dweller":{"titulo":"Well Dweller - V 9.30.2026 / Build 25633433","fecha":"2026-12-07T09:44:37Z","tamano":"0.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Tiny Bookshop - V 1.1.16 / Build 27054580](https://ankergames.net/game/tiny-bookshop) — en la fuente: Tiny Bookshop – V 1.1.6 / Build 23094394
+  `"tiny-bookshop":{"titulo":"Tiny Bookshop - V 1.1.16 / Build 27054580","fecha":"2026-12-07T08:27:42Z","tamano":"0.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [God of War - V 1.0.13 / Build 11168363](https://ankergames.net/game/god-of-war) — en la fuente: God of War V 1.0.13 – V 1.0.13
+  `"god-of-war":{"titulo":"God of War - V 1.0.13 / Build 11168363","fecha":"2026-12-07T08:23:46Z","tamano":"42.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Wolfenstein: The Old Blood - Build 616161](https://ankergames.net/game/wolfenstein-the-old-blood) — en la fuente: Wolfenstein: The Old Blood – Build: 616161
   `"wolfenstein-the-old-blood":{"titulo":"Wolfenstein: The Old Blood - Build 616161","fecha":"2026-12-07T08:02:29Z","tamano":"35.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [PAPERHEAD - V 52.1 / Build 26502540](https://ankergames.net/game/paperhead) — en la fuente: PAPERHEAD – V 50.3 / Build 26138042
@@ -265,14 +289,10 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"the-spell-brigade":{"titulo":"The Spell Brigade - V 1.3.2.21803 / Build 27031902","fecha":"2026-12-01T09:40:40Z","tamano":"1.4 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Songs of Glimmerwick - V 1.18 / Build 27039982](https://ankergames.net/game/songs-of-glimmerwick) — en la fuente: Songs of Glimmerwick – V 1.15 / Build 26739419
   `"songs-of-glimmerwick":{"titulo":"Songs of Glimmerwick - V 1.18 / Build 27039982","fecha":"2026-12-01T09:31:34Z","tamano":"1.5 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Valheim - V 1.0.32 / Build 27032906](https://ankergames.net/game/valheim) — en la fuente: Valheim – V 0.221.12 / Build 21981559
-  `"valheim":{"titulo":"Valheim - V 1.0.32 / Build 27032906","fecha":"2026-12-01T09:27:53Z","tamano":"4.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Gunner, HEAT, PC! - V 20261130 / Build 27042458](https://ankergames.net/game/gunner-heat-pc) — en la fuente: Gunner, HEAT, PC! – V 20260814.1 / Build 24952526
   `"gunner-heat-pc":{"titulo":"Gunner, HEAT, PC! - V 20261130 / Build 27042458","fecha":"2026-12-01T09:20:50Z","tamano":"3.9 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Ale & Tale Tavern - V 1.6.20.0 / Build 26971757](https://ankergames.net/game/ale-tale-tavern) — en la fuente: Ale & Tale Tavern – V 1.6.7 / Build 23818114 + Co-Op
   `"ale-tale-tavern":{"titulo":"Ale & Tale Tavern - V 1.6.20.0 / Build 26971757","fecha":"2026-12-01T09:11:14Z","tamano":"2.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [ReStory: Chill Electronics Repairs - V 1.0.043r / Build 27032134](https://ankergames.net/game/restory-chill-electronics-repairs) — en la fuente: ReStory: Chill Electronics Repairs – V 1.0.033r / Build 26253677
-  `"restory-chill-electronics-repairs":{"titulo":"ReStory: Chill Electronics Repairs - V 1.0.043r / Build 27032134","fecha":"2026-12-01T09:10:44Z","tamano":"0.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Gamer Stop Simulator - V 1.0 / Build 26890851](https://ankergames.net/game/gamer-stop-simulator) — en la fuente: Gamer Stop Simulator – V 0.07 / Build 21621428
   `"gamer-stop-simulator":{"titulo":"Gamer Stop Simulator - V 1.0 / Build 26890851","fecha":"2026-12-01T08:53:24Z","tamano":"3.5 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Knightica - V 1.4.2 / Build 26970096](https://ankergames.net/game/knightica) — en la fuente: Knightica – V 1.1.1a / Build 20497882
@@ -561,8 +581,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"crimson-moon":{"titulo":"Crimson Moon - V 1.1.1 / Build 26612477","fecha":"2026-11-18T10:51:59Z","tamano":"27 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Rubinite - V 202611172335 / Build 26734516](https://ankergames.net/game/rubinite) — en la fuente: Rubinite – V 202608150208 / Build 24740490
   `"rubinite":{"titulo":"Rubinite - V 202611172335 / Build 26734516","fecha":"2026-11-18T09:22:27Z","tamano":"0.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Grim Dawn - V 1.3.1.2 / Build 26655545](https://ankergames.net/game/grim-dawn-definitive-edition) — en la fuente: Grim Dawn – V 1.3.0.8 / Build 24825149
-  `"grim-dawn-definitive-edition":{"titulo":"Grim Dawn - V 1.3.1.2 / Build 26655545","fecha":"2026-11-18T09:09:32Z","tamano":"14 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [The Farmer Was Replaced - Build 26732695](https://ankergames.net/game/the-farmer-was-replaced) — en la fuente: The Farmer Was Replaced – Build 25234622
   `"the-farmer-was-replaced":{"titulo":"The Farmer Was Replaced - Build 26732695","fecha":"2026-11-18T08:59:44Z","tamano":"0.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Of Ash and Steel - V 1.08 / Build 24202860](https://ankergames.net/game/of-ash-and-steel) — en la fuente: Of Ash and Steel – V 1.05 / Build 21258402
@@ -885,8 +903,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"nubbys-number-factory":{"titulo":"Nubby's Number Factory - Build 26413919","fecha":"2026-11-11T09:52:48Z","tamano":"0.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Retro Rewind - Video Store Simulator - Build 26584658](https://ankergames.net/game/retro-rewind-video-store-simulator) — en la fuente: Retro Rewind – Build 23247526
   `"retro-rewind-video-store-simulator":{"titulo":"Retro Rewind - Video Store Simulator - Build 26584658","fecha":"2026-11-11T09:28:37Z","tamano":"2.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Granny - V 1.3.5 / Build 24593480](https://ankergames.net/game/granny) — en la fuente: Granny – Build 21006637
-  `"granny":{"titulo":"Granny - V 1.3.5 / Build 24593480","fecha":"2026-11-11T09:03:05Z","tamano":"0.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Another Eden Begins - Build 26480618](https://ankergames.net/game/another-eden-begins) — en la fuente: Another Eden Begins – V 1.1.3 / Build 25819247
   `"another-eden-begins":{"titulo":"Another Eden Begins - Build 26480618","fecha":"2026-11-11T08:58:41Z","tamano":"10.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [REANIMAL - V 368137 / Build 7836543](https://ankergames.net/game/reanimal) — en la fuente: REANIMAL – V 368137 / Build 24819707
@@ -967,8 +983,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"the-sims-4":{"titulo":"The Sims 4 - V 1.129.39.1030 / Build 25966929","fecha":"2026-11-07T10:27:11Z","tamano":"76.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Cooking Simulator - V 7.7.0 / Build 26458658](https://ankergames.net/game/cooking-simulator) — en la fuente: Cooking Simulator – V 7.3.3 / Build 23196821
   `"cooking-simulator":{"titulo":"Cooking Simulator - V 7.7.0 / Build 26458658","fecha":"2026-11-07T10:08:16Z","tamano":"13.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Castlevania: Belmont's Curse - Build 26485918](https://ankergames.net/game/castlevania-belmonts-curse) — en la fuente: Castlevania: Belmont's Curse – Build 25766122
-  `"castlevania-belmonts-curse":{"titulo":"Castlevania: Belmont's Curse - Build 26485918","fecha":"2026-11-07T09:12:37Z","tamano":"6.5 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [CarX Street - V 1.16.1 / Build 26481722](https://ankergames.net/game/carx-street) — en la fuente: CarX Street – V 1.15.0 / Build 25101487
   `"carx-street":{"titulo":"CarX Street - V 1.16.1 / Build 26481722","fecha":"2026-11-07T08:12:47Z","tamano":"18.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [DRAGON BALL Sparking! ZERO - V 3022.021.003.012.015 / Build 1940939](https://ankergames.net/game/dragon-ball-sparking-zero) — en la fuente: DRAGON BALL Sparking! ZERO – V 2019.018.003.011.012 / Build 22517964
@@ -1251,8 +1265,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"dread-delusion":{"titulo":"Dread Delusion - V 1.3.7 / Build 25907859","fecha":"2026-10-15T07:41:21Z","tamano":"0.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [ASTRONEER - V 1.45.1.0 / Build 20229486](https://ankergames.net/game/astroneer) — en la fuente: ASTRONEER – V 1.43.2 / Build 24409322
   `"astroneer":{"titulo":"ASTRONEER - V 1.45.1.0 / Build 20229486","fecha":"2026-10-15T06:58:39Z","tamano":"3.0 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Superhot VR - V 1.73 / Build 20299759](https://ankergames.net/game/superhot-vr) — en la fuente: Superhot VR – Build 24491302
-  `"superhot-vr":{"titulo":"Superhot VR - V 1.73 / Build 20299759","fecha":"2026-10-14T10:27:30Z","tamano":"0.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [RESIDENT EVIL 7 biohazard - V 1.0.0.7 / Build 11636119](https://ankergames.net/game/resident-evil-7-biohazard) — en la fuente: RESIDENT EVIL 7 biohazard – V 1.0.0.7 / Build 22773795
   `"resident-evil-7-biohazard":{"titulo":"RESIDENT EVIL 7 biohazard - V 1.0.0.7 / Build 11636119","fecha":"2026-10-14T10:22:11Z","tamano":"59.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Voidtrain - V 1.07 / Build 25711265](https://ankergames.net/game/voidtrain) — en la fuente: Voidtrain – V 1.06 / Build 24344239
@@ -1335,8 +1347,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"mars-first-logistics":{"titulo":"Mars First Logistics - V 202610030813 / Build 21719728","fecha":"2026-10-03T11:31:45Z","tamano":"0.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Ruins of Dawn - V 1.23 / Build 14404437](https://ankergames.net/game/ruins-of-dawn) — en la fuente: Ruins of Dawn – V 1.2 / Build 25281393
   `"ruins-of-dawn":{"titulo":"Ruins of Dawn - V 1.23 / Build 14404437","fecha":"2026-10-03T08:59:48Z","tamano":"2.4 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Well Dweller - V 9.30.2026 / Build 25633433](https://ankergames.net/game/well-dweller) — en la fuente: Well Dweller – V 9.30.2026 / Build 25633433)
-  `"well-dweller":{"titulo":"Well Dweller - V 9.30.2026 / Build 25633433","fecha":"2026-10-03T08:19:38Z","tamano":"0.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Ys IX: Monstrum Nox - V 1.1.4 / Build 9885278](https://ankergames.net/game/ys-ix-monstrum-nox) — en la fuente: Ys IX: Monstrum Nox – V 1.1.4 / Build 16619765
   `"ys-ix-monstrum-nox":{"titulo":"Ys IX: Monstrum Nox - V 1.1.4 / Build 9885278","fecha":"2026-10-03T00:00:00Z","tamano":"7.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Lies of P - V 1.14.0.0 / Build 22579715](https://ankergames.net/game/lies-of-p) — en la fuente: Lies of P – V 1.14.0.0 / Build 25227444
@@ -1749,8 +1759,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"s-t-a-l-k-e-r-shadow-of-chornobyl-enhanced-edition":{"titulo":"S.T.A.L.K.E.R. Shadow of Chornobyl - Enhanced Edition - V 1.10.3 / Build 24343447","fecha":"2026-07-21T07:53:59Z","tamano":"8.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [The Life and Suffering of Sir Brante - Build 24280929](https://ankergames.net/game/the-life-and-suffering-of-sir-brante) — en la fuente: The Life and Suffering of Sir Brante – Build: 24280929
   `"the-life-and-suffering-of-sir-brante":{"titulo":"The Life and Suffering of Sir Brante - Build 24280929","fecha":"2026-07-21T06:49:28Z","tamano":"2.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [God of War - V 1.0.13 / Build 11168363](https://ankergames.net/game/god-of-war) — en la fuente: God of War V 1.0.13 – V 1.0.13
-  `"god-of-war":{"titulo":"God of War - V 1.0.13 / Build 11168363","fecha":"2026-07-21T01:41:05Z","tamano":"41.5 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Coral Island - V 1.3-1249 / Build 23218978](https://ankergames.net/game/coral-island) — en la fuente: Coral Island – v1.2b + Co-Op / Build 21017909
   `"coral-island":{"titulo":"Coral Island - V 1.3-1249 / Build 23218978","fecha":"2026-07-20T12:55:33Z","tamano":"13.4 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Librarian: Tidy Up the Arcane Library! - V 1.0.13 / Build 25010899](https://ankergames.net/game/librarian-tidy-up-the-arcane-library) — en la fuente: Librarian: Tidy Up the Arcane Library! – V 1.0.12 / Build 24179151
@@ -1897,8 +1905,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"hydroneer":{"titulo":"Hydroneer - Build 23218978","fecha":"2026-05-16T20:40:57Z","tamano":"4.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Tiny Bunny - Build 23204378](https://ankergames.net/game/tiny-bunny) — en la fuente: Tiny Bunny – B 23204378
   `"tiny-bunny":{"titulo":"Tiny Bunny - Build 23204378","fecha":"2026-05-15T06:56:12Z","tamano":"6.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Tiny Bookshop - V 1.1.6 / Build 24865609](https://ankergames.net/game/tiny-bookshop) — en la fuente: Tiny Bookshop – V 1.1.6 / Build 23094394
-  `"tiny-bookshop":{"titulo":"Tiny Bookshop - V 1.1.6 / Build 24865609","fecha":"2026-05-13T07:58:15Z","tamano":"0.9 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Darwin's Paradox! - V 1.0.2.25172 / Build 21719728](https://ankergames.net/game/darwin-s-paradox) — en la fuente: Darwin's Paradox! – Build 22328089
   `"darwin-s-paradox":{"titulo":"Darwin's Paradox! - V 1.0.2.25172 / Build 21719728","fecha":"2026-05-09T20:11:27Z","tamano":"7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Lethal Company - V 81 / Build 25172482](https://ankergames.net/game/lethal-company) — en la fuente: Lethal Company – V 81 / Build 22825947 + Co-Op
@@ -1989,14 +1995,10 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"mafia":{"titulo":"Mafia - Build 2300614","fecha":"2026-03-27T00:00:00Z","tamano":"2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Avowed - V 2.1.0.0 / Build 22470595](https://ankergames.net/game/avowed) — en la fuente: Avowed – V 1.5.2.0 / Build 21106557
   `"avowed":{"titulo":"Avowed - V 2.1.0.0 / Build 22470595","fecha":"2026-03-26T15:49:38Z","tamano":"69.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Getting Over It with Bennett Foddy - V 1.7 / Build 25296006](https://ankergames.net/game/getting-over-it-with-bennett-foddy) — en la fuente: Getting Over It with Bennett Foddy – V 1.7 / Build 8111718
-  `"getting-over-it-with-bennett-foddy":{"titulo":"Getting Over It with Bennett Foddy - V 1.7 / Build 25296006","fecha":"2026-03-26T07:39:53Z","tamano":"0.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [POSTAL 2 - Build 11052972](https://ankergames.net/game/postal-2) — en la fuente: POSTAL 2 V 5025 – V 5025
   `"postal-2":{"titulo":"POSTAL 2 - Build 11052972","fecha":"2026-03-25T11:18:58Z","tamano":"3.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [MIO: Memories in Orbit - V r21756 / Build 22054367](https://ankergames.net/game/mio-memories-in-orbit) — en la fuente: MIO: Memories in Orbit – V r21606 / Build 21209631
   `"mio-memories-in-orbit":{"titulo":"MIO: Memories in Orbit - V r21756 / Build 22054367","fecha":"2026-03-18T11:29:58Z","tamano":"3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [SUPERHOT - Build 20299759](https://ankergames.net/game/superhot) — en la fuente: SUPERHOT – Build 12661657
-  `"superhot":{"titulo":"SUPERHOT - Build 20299759","fecha":"2026-03-16T07:12:29Z","tamano":"1.5 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [DREDGE - V 1.5.3 Build 2879 / Build 11165908](https://ankergames.net/game/dredge) — en la fuente: DREDGE – V 1.5.3 Build 2879 / Build 15610477
   `"dredge":{"titulo":"DREDGE - V 1.5.3 Build 2879 / Build 11165908","fecha":"2026-03-15T17:48:28Z","tamano":"0.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [ROBOBEAT - V 1.5.1 / Build 25144234](https://ankergames.net/game/robobeat) — en la fuente: ROBOBEAT – v1.5.1 / Build 20253911
@@ -2017,8 +2019,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"the-slormancer":{"titulo":"The Slormancer - V 1.0.2c / Build 20281392","fecha":"2026-03-14T08:04:00Z","tamano":"0.3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Kingdom Rush 5: Alliance TD - V 7.00.62 / Build 24662480](https://ankergames.net/game/kingdom-rush-5-alliance-td) — en la fuente: Kingdom Rush 5: Alliance TD – V 7.00.62 / Build 22337238
   `"kingdom-rush-5-alliance-td":{"titulo":"Kingdom Rush 5: Alliance TD - V 7.00.62 / Build 24662480","fecha":"2026-03-14T07:09:07Z","tamano":"1.5 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [The Walking Dead - Build 244978](https://ankergames.net/game/the-walking-dead) — en la fuente: The Walking Dead – Build: 244978
-  `"the-walking-dead":{"titulo":"The Walking Dead - Build 244978","fecha":"2026-03-14T00:00:00Z","tamano":"4.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Five Hearts Under One Roof - Build 21315247](https://ankergames.net/game/five-hearts-under-one-roof) — en la fuente: Five Hearts Under One Roof – B 21315247
   `"five-hearts-under-one-roof":{"titulo":"Five Hearts Under One Roof - Build 21315247","fecha":"2026-03-13T17:14:07Z","tamano":"25.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Contraband Police - Build 22125903](https://ankergames.net/game/contraband-police) — en la fuente: Contraband Police – V 10.7.3.1 /Build 20877214
@@ -2131,8 +2131,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"dmc-devil-may-cry":{"titulo":"DmC Devil May Cry - Build 18562629","fecha":"2026-02-15T01:30:00Z","tamano":"10 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Endzone 2 - V 1.0.9356.17132 / Build 25442319](https://ankergames.net/game/endzone-2) — en la fuente: Endzone 2 – V 1.0.9356 / Build 19579411
   `"endzone-2":{"titulo":"Endzone 2 - V 1.0.9356.17132 / Build 25442319","fecha":"2026-02-10T08:37:30Z","tamano":"5.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Streamer Life Simulator 2 - V 1.0 / Build 4357434](https://ankergames.net/game/streamer-life-simulator-2) — en la fuente: Streamer Life Simulator 2 – V 0.161 / Build 18763240
-  `"streamer-life-simulator-2":{"titulo":"Streamer Life Simulator 2 - V 1.0 / Build 4357434","fecha":"2026-02-09T05:33:41Z","tamano":"3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Green Hell - V 2.9.5 (build 114117 / Build 25172482](https://ankergames.net/game/green-hell) — en la fuente: Green Hell – V 2.9.4 (build 113004) + Co-Op / Build 21440095
   `"green-hell":{"titulo":"Green Hell - V 2.9.5 (build 114117 / Build 25172482","fecha":"2026-02-09T05:31:27Z","tamano":"7.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Death Must Die - V 0.8.8a / Build 20281392](https://ankergames.net/game/death-must-die) — en la fuente: Death Must Die – V 0.8.7 / Build 21239360
@@ -2156,6 +2154,50 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
 
 ## Sin enlace en la fuente
 
+- [Raft - V 1.1.01 / Build 22312909](https://ankergames.net/game/raft)
+  `"raft":{"titulo":"Raft - V 1.1.01 / Build 22312909","fecha":"2026-12-07T20:39:59Z","tamano":"3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Resident Evil 2 - Build 11636119](https://ankergames.net/game/resident-evil-2)
+  `"resident-evil-2":{"titulo":"Resident Evil 2 - Build 11636119","fecha":"2026-12-07T20:36:31Z","tamano":"25.4 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Yakuza Kiwami - V 2.13 / Build 21567470](https://ankergames.net/game/yakuza-kiwami)
+  `"yakuza-kiwami":{"titulo":"Yakuza Kiwami - V 2.13 / Build 21567470","fecha":"2026-12-07T20:19:47Z","tamano":"27.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Taxi Life A City Driving Simulator - V 1.18.30464 / Build 19666656](https://ankergames.net/game/taxi-life-a-city-driving-simulator)
+  `"taxi-life-a-city-driving-simulator":{"titulo":"Taxi Life A City Driving Simulator - V 1.18.30464 / Build 19666656","fecha":"2026-12-07T17:04:04Z","tamano":"4 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Wolfenstein The New Order - V 1.0.0.2 / Build 2708229](https://ankergames.net/game/wolfenstein-the-new-order)
+  `"wolfenstein-the-new-order":{"titulo":"Wolfenstein The New Order - V 1.0.0.2 / Build 2708229","fecha":"2026-12-07T16:53:22Z","tamano":"41.3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [007 First Light - V 1.3.2 / Build 26430236](https://ankergames.net/game/007-first-light)
+  `"007-first-light":{"titulo":"007 First Light - V 1.3.2 / Build 26430236","fecha":"2026-12-07T14:02:56Z","tamano":"50.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Big Walk - V 1.6.0 / Build 25723723](https://ankergames.net/game/big-walk)
+  `"big-walk":{"titulo":"Big Walk - V 1.6.0 / Build 25723723","fecha":"2026-12-07T13:51:52Z","tamano":"3.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Baldur's Gate II: Enhanced Edition - V 2.7.3.0 / Build 26309478](https://ankergames.net/game/baldur-s-gate-ii)
+  `"baldur-s-gate-ii":{"titulo":"Baldur's Gate II: Enhanced Edition - V 2.7.3.0 / Build 26309478","fecha":"2026-12-07T13:45:48Z","tamano":"3.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [The Quarry - V 1.07 / Build 11105655](https://ankergames.net/game/the-quarry)
+  `"the-quarry":{"titulo":"The Quarry - V 1.07 / Build 11105655","fecha":"2026-12-07T13:33:27Z","tamano":"45.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Slime Rancher - V 1.4.4 / Build 20421381](https://ankergames.net/game/slime-rancher)
+  `"slime-rancher":{"titulo":"Slime Rancher - V 1.4.4 / Build 20421381","fecha":"2026-12-07T13:30:13Z","tamano":"1.0 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Door Kickers 2 Task Force North - V 1.14 / Build 27084057](https://ankergames.net/game/door-kickers-2-task-force-north)
+  `"door-kickers-2-task-force-north":{"titulo":"Door Kickers 2 Task Force North - V 1.14 / Build 27084057","fecha":"2026-12-07T13:22:46Z","tamano":"1.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Hollow Knight - V 1.5.12620 / Build 22529139](https://ankergames.net/game/hollow-knight)
+  `"hollow-knight":{"titulo":"Hollow Knight - V 1.5.12620 / Build 22529139","fecha":"2026-12-07T12:33:57Z","tamano":"1.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Phantom Blade Zero - Build 26367565](https://ankergames.net/game/phantom-blade-zero)
+  `"phantom-blade-zero":{"titulo":"Phantom Blade Zero - Build 26367565","fecha":"2026-12-07T11:43:09Z","tamano":"139 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Totally Accurate Battle Simulator - V 1.1.8.7 / Build 21019909](https://ankergames.net/game/totally-accurate-battle-simulator)
+  `"totally-accurate-battle-simulator":{"titulo":"Totally Accurate Battle Simulator - V 1.1.8.7 / Build 21019909","fecha":"2026-12-07T11:32:30Z","tamano":"2.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Woman Simulator - V 1.0.26 / Build 25755503](https://ankergames.net/game/woman-simulator)
+  `"woman-simulator":{"titulo":"Woman Simulator - V 1.0.26 / Build 25755503","fecha":"2026-12-07T11:28:12Z","tamano":"6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [God of War III Remastered - V 1.02 / Build 26367565](https://ankergames.net/game/god-of-war-iii-remastered)
+  `"god-of-war-iii-remastered":{"titulo":"God of War III Remastered - V 1.02 / Build 26367565","fecha":"2026-12-07T11:09:15Z","tamano":"19.4 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Attack on Titan 3 - V 1.0.0.0 / Build 26917873](https://ankergames.net/game/attack-on-titan-3)
+  `"attack-on-titan-3":{"titulo":"Attack on Titan 3 - V 1.0.0.0 / Build 26917873","fecha":"2026-12-07T10:11:00Z","tamano":"94 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Undertale - V 1.08 / Build 4279148](https://ankergames.net/game/undertale)
+  `"undertale":{"titulo":"Undertale - V 1.08 / Build 4279148","fecha":"2026-12-07T09:59:35Z","tamano":"0.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Order of the Sinking Star - Build 26825502](https://ankergames.net/game/order-of-the-sinking-star)
+  `"order-of-the-sinking-star":{"titulo":"Order of the Sinking Star - Build 26825502","fecha":"2026-12-07T09:58:17Z","tamano":"11.5 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Unpacking - Build 20252641](https://ankergames.net/game/unpacking)
+  `"unpacking":{"titulo":"Unpacking - Build 20252641","fecha":"2026-12-07T09:42:56Z","tamano":"0.3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Need for Speed Most Wanted - V 1.5.0.0 / Build 10351185](https://ankergames.net/game/need-for-speed-most-wanted)
+  `"need-for-speed-most-wanted":{"titulo":"Need for Speed Most Wanted - V 1.5.0.0 / Build 10351185","fecha":"2026-12-07T09:04:47Z","tamano":"6.3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Lost Bitcoin - Build 27190244](https://ankergames.net/game/lost-bitcoin)
+  `"lost-bitcoin":{"titulo":"Lost Bitcoin - Build 27190244","fecha":"2026-12-07T08:26:04Z","tamano":"0.4 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [ELDEN RING NIGHTREIGN - V 1.03.3 / Build 22818764](https://ankergames.net/game/elden-ring-nightreign)
   `"elden-ring-nightreign":{"titulo":"ELDEN RING NIGHTREIGN - V 1.03.3 / Build 22818764","fecha":"2026-12-07T06:57:30Z","tamano":"26.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Lossless Scaling - V 3.2.2 / Build 19655272](https://ankergames.net/game/lossless-scaling)
@@ -2172,8 +2214,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"one-more-lawn":{"titulo":"One More Lawn - V 1.0.6 / Build 27046512","fecha":"2026-12-06T17:56:05Z","tamano":"0.4 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Legend of Defenders - V 1.1.5 / Build 27184549](https://ankergames.net/game/legend-of-defenders)
   `"legend-of-defenders":{"titulo":"Legend of Defenders - V 1.1.5 / Build 27184549","fecha":"2026-12-06T17:53:37Z","tamano":"0.5 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Lost Bitcoin - V 0.1.0 / Build 27182698](https://ankergames.net/game/lost-bitcoin)
-  `"lost-bitcoin":{"titulo":"Lost Bitcoin - V 0.1.0 / Build 27182698","fecha":"2026-12-06T17:51:59Z","tamano":"0.4 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Ranch Simulator - V s1.37.41s / Build 26973321](https://ankergames.net/game/ranch-simulator-build-farm-hunt)
   `"ranch-simulator-build-farm-hunt":{"titulo":"Ranch Simulator - V s1.37.41s / Build 26973321","fecha":"2026-12-06T17:06:21Z","tamano":"9.3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Cyberpunk 2077 - V 2.5 Hotfix / Build 26161058](https://ankergames.net/game/cyberpunk-2077)
@@ -2246,12 +2286,8 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"cooking-simulator-2-better-together":{"titulo":"Cooking Simulator 2: Better Together - V 1.23.1f72f80 / Build 26103312","fecha":"2026-12-02T15:14:33Z","tamano":"9 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [SONIC PICO PARK - V 1.0.1 / Build 26663894](https://ankergames.net/game/sonic-pico-park)
   `"sonic-pico-park":{"titulo":"SONIC PICO PARK - V 1.0.1 / Build 26663894","fecha":"2026-12-02T14:57:08Z","tamano":"0.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Door Kickers 2 Task Force North - V 1.14 / Build 27084057](https://ankergames.net/game/door-kickers-2-task-force-north)
-  `"door-kickers-2-task-force-north":{"titulo":"Door Kickers 2 Task Force North - V 1.14 / Build 27084057","fecha":"2026-12-02T12:32:13Z","tamano":"1.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Fish to Dish: Idle Sushi - V 3.05.82 / Build 26425006](https://ankergames.net/game/fish-to-dish-idle-sushi)
   `"fish-to-dish-idle-sushi":{"titulo":"Fish to Dish: Idle Sushi - V 3.05.82 / Build 26425006","fecha":"2026-12-02T10:34:19Z","tamano":"0.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Baldur's Gate II: Enhanced Edition - V 2.7.3.0 / Build 26309478](https://ankergames.net/game/baldur-s-gate-ii)
-  `"baldur-s-gate-ii":{"titulo":"Baldur's Gate II: Enhanced Edition - V 2.7.3.0 / Build 26309478","fecha":"2026-12-02T10:17:26Z","tamano":"3.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Farm & Feast - V 0.2.3 / Build 27067589](https://ankergames.net/game/farm-feast)
   `"farm-feast":{"titulo":"Farm & Feast - V 0.2.3 / Build 27067589","fecha":"2026-12-02T10:01:58Z","tamano":"0.5 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Carry The Glass - V 3.0.0.820 / Build 27080293](https://ankergames.net/game/carry-the-glass)
@@ -2410,8 +2446,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"ea-sports-fc-27":{"titulo":"EA SPORTS FC 27 - V 1.2.0 / 1.0.142.12546 / Build 26456220","fecha":"2026-11-23T09:39:02Z","tamano":"66.3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [The Escapists 2 - Build 5292929](https://ankergames.net/game/the-escapists-2)
   `"the-escapists-2":{"titulo":"The Escapists 2 - Build 5292929","fecha":"2026-11-23T09:37:45Z","tamano":"1.4 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Phantom Blade Zero - Build 26367565](https://ankergames.net/game/phantom-blade-zero)
-  `"phantom-blade-zero":{"titulo":"Phantom Blade Zero - Build 26367565","fecha":"2026-11-23T09:26:12Z","tamano":"139 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Assassin's Creed III Remastered - V 1.0.3 / Build 11324511](https://ankergames.net/game/assassins-creed-iii)
   `"assassins-creed-iii":{"titulo":"Assassin's Creed III Remastered - V 1.0.3 / Build 11324511","fecha":"2026-11-23T08:32:17Z","tamano":"26.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Train Sim World 7 - Build 26272722](https://ankergames.net/game/train-sim-world-7)
@@ -2426,16 +2460,12 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"i-am-your-beast":{"titulo":"I Am Your Beast - V 2026.47.B / Build 26820143","fecha":"2026-11-21T08:48:36Z","tamano":"1.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [In Stars And Time - V 1.0.8 / Build 25984631](https://ankergames.net/game/in-stars-and-time)
   `"in-stars-and-time":{"titulo":"In Stars And Time - V 1.0.8 / Build 25984631","fecha":"2026-11-21T08:38:09Z","tamano":"0.4 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Order of the Sinking Star - Build 26825502](https://ankergames.net/game/order-of-the-sinking-star)
-  `"order-of-the-sinking-star":{"titulo":"Order of the Sinking Star - Build 26825502","fecha":"2026-11-21T08:33:11Z","tamano":"11.5 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Exanima - V 0.9.5.2g / Build 25803178](https://ankergames.net/game/exanima)
   `"exanima":{"titulo":"Exanima - V 0.9.5.2g / Build 25803178","fecha":"2026-11-21T07:28:08Z","tamano":"5.4 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [MY HERO ACADEMIA: All’s Justice - V 04.00 / Build 24120091](https://ankergames.net/game/my-hero-academia-all-s-justice)
   `"my-hero-academia-all-s-justice":{"titulo":"MY HERO ACADEMIA: All’s Justice - V 04.00 / Build 24120091","fecha":"2026-11-21T06:38:59Z","tamano":"13.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Shieldwall - V 1.1.0 / Build 17753905](https://ankergames.net/game/shieldwall)
   `"shieldwall":{"titulo":"Shieldwall - V 1.1.0 / Build 17753905","fecha":"2026-11-21T05:24:52Z","tamano":"3.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Undertale - V 1.08 / Build 4279148](https://ankergames.net/game/undertale)
-  `"undertale":{"titulo":"Undertale - V 1.08 / Build 4279148","fecha":"2026-11-20T12:14:29Z","tamano":"0.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Grand Theft Auto: Vice City - V 1.113.49697469 / Build 16390876](https://ankergames.net/game/grand-theft-auto-vice-city)
   `"grand-theft-auto-vice-city":{"titulo":"Grand Theft Auto: Vice City - V 1.113.49697469 / Build 16390876","fecha":"2026-11-20T12:13:17Z","tamano":"9.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Invokyr - V 0.44.17 / Build 26783147](https://ankergames.net/game/invokyr)
@@ -2520,8 +2550,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"fable-iii":{"titulo":"Fable III - Build 25839","fecha":"2026-11-14T10:31:25Z","tamano":"6.5 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Forza Horizon 2 - V 1.0.0.64 / Build 462](https://ankergames.net/game/forza-horizon-2)
   `"forza-horizon-2":{"titulo":"Forza Horizon 2 - V 1.0.0.64 / Build 462","fecha":"2026-11-14T10:31:25Z","tamano":"53.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [God of War III Remastered - V 1.02 / Build 25355156](https://ankergames.net/game/god-of-war-iii-remastered)
-  `"god-of-war-iii-remastered":{"titulo":"God of War III Remastered - V 1.02 / Build 25355156","fecha":"2026-11-14T10:31:25Z","tamano":"34.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Ratchet & Clank - V 01.00 / Build 3373500](https://ankergames.net/game/ratchet-clank)
   `"ratchet-clank":{"titulo":"Ratchet & Clank - V 01.00 / Build 3373500","fecha":"2026-11-14T10:31:25Z","tamano":"22.3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [UNCHARTED The Nathan Drake Collection - V 1.02 / Build 251883](https://ankergames.net/game/uncharted-the-nathan-drake-collection)
@@ -2706,8 +2734,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"lost-records-bloom-rage":{"titulo":"Lost Records: Bloom & Rage - V 2.04.132116 / Build 22055747","fecha":"2026-11-14T10:31:13Z","tamano":"38.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Restaurats - V 0.20.5.9 / Build 21719728](https://ankergames.net/game/restaurats)
   `"restaurats":{"titulo":"Restaurats - V 0.20.5.9 / Build 21719728","fecha":"2026-11-14T10:31:13Z","tamano":"5.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Woman Simulator - V 1.0.26 / Build 26054124](https://ankergames.net/game/woman-simulator)
-  `"woman-simulator":{"titulo":"Woman Simulator - V 1.0.26 / Build 26054124","fecha":"2026-11-14T10:31:13Z","tamano":"6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [FINAL FANTASY VIII - REMASTERED - Build 8131267](https://ankergames.net/game/final-fantasy-viii-remastered)
   `"final-fantasy-viii-remastered":{"titulo":"FINAL FANTASY VIII - REMASTERED - Build 8131267","fecha":"2026-11-14T10:31:12Z","tamano":"2.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Hyper Light Drifter - V 1.0.0.2 / Build 25800245](https://ankergames.net/game/hyper-light-drifter)
@@ -2754,8 +2780,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"lego-star-wars-the-complete-saga":{"titulo":"LEGO Star Wars The Complete Saga - Build 1017673","fecha":"2026-11-14T10:31:09Z","tamano":"4.3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [SchoolBoy Runaway - Build 23496957](https://ankergames.net/game/schoolboy-runaway)
   `"schoolboy-runaway":{"titulo":"SchoolBoy Runaway - Build 23496957","fecha":"2026-11-14T10:31:09Z","tamano":"0.4 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Unpacking - Build 20252641](https://ankergames.net/game/unpacking)
-  `"unpacking":{"titulo":"Unpacking - Build 20252641","fecha":"2026-11-14T10:31:09Z","tamano":"0.3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [A Game About Digging A Hole - Build 26323377](https://ankergames.net/game/a-game-about-digging-a-hole)
   `"a-game-about-digging-a-hole":{"titulo":"A Game About Digging A Hole - Build 26323377","fecha":"2026-11-14T10:31:08Z","tamano":"0.9 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Crysis Warhead - V 1.1.1.711 / Build 415865](https://ankergames.net/game/crysis-warhead)
@@ -2808,8 +2832,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"prince-of-persia-the-two-thrones":{"titulo":"Prince of Persia The Two Thrones - Build 252081","fecha":"2026-11-14T10:31:06Z","tamano":"1.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Tomb Raider: Underworld - Build 251883](https://ankergames.net/game/tomb-raider-underworld)
   `"tomb-raider-underworld":{"titulo":"Tomb Raider: Underworld - Build 251883","fecha":"2026-11-14T10:31:06Z","tamano":"6.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Totally Accurate Battle Simulator - V 1.1.8.7 / Build 20405346](https://ankergames.net/game/totally-accurate-battle-simulator)
-  `"totally-accurate-battle-simulator":{"titulo":"Totally Accurate Battle Simulator - V 1.1.8.7 / Build 20405346","fecha":"2026-11-14T10:31:06Z","tamano":"1.4 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Call of Duty Black Ops II - V 447 [43.0.-1.0] / Build 22081346](https://ankergames.net/game/call-of-duty-black-ops-ii)
   `"call-of-duty-black-ops-ii":{"titulo":"Call of Duty Black Ops II - V 447 [43.0.-1.0] / Build 22081346","fecha":"2026-11-14T10:31:05Z","tamano":"21.5 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Call of Duty Modern Warfare 3 - Build 714198](https://ankergames.net/game/call-of-duty-modern-warfare-3)
@@ -2818,8 +2840,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"grand-theft-auto-iii":{"titulo":"Grand Theft Auto III - V 1.113.49697469 / Build 16390603","fecha":"2026-11-14T10:31:05Z","tamano":"4.4 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Mortal Kombat X - V 0.306-05.126703.1 / Build 22112346](https://ankergames.net/game/mortal-kombat-x)
   `"mortal-kombat-x":{"titulo":"Mortal Kombat X - V 0.306-05.126703.1 / Build 22112346","fecha":"2026-11-14T10:31:05Z","tamano":"37.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Need for Speed Most Wanted - V 1.5.0.0 / Build 26437602](https://ankergames.net/game/need-for-speed-most-wanted)
-  `"need-for-speed-most-wanted":{"titulo":"Need for Speed Most Wanted - V 1.5.0.0 / Build 26437602","fecha":"2026-11-14T10:31:05Z","tamano":"6.3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Tomb Raider - V 1.01.0.0 / Build 251883](https://ankergames.net/game/tomb-raider)
   `"tomb-raider":{"titulo":"Tomb Raider - V 1.01.0.0 / Build 251883","fecha":"2026-11-14T10:31:05Z","tamano":"20.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Finals Week - V 1311_18_3.0.2 / Build 21719728](https://ankergames.net/game/finals-week)
@@ -2908,8 +2928,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"the-jackbox-party-pack-7":{"titulo":"The Jackbox Party Pack 7 - Build 15437980","fecha":"2026-11-07T01:00:00Z","tamano":"1.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Hogwarts Legacy - V 1613387 / Build 12823607](https://ankergames.net/game/hogwarts-legacy)
   `"hogwarts-legacy":{"titulo":"Hogwarts Legacy - V 1613387 / Build 12823607","fecha":"2026-11-06T18:42:59Z","tamano":"68.9 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [007 First Light - V 1.3.2 / Build 251800](https://ankergames.net/game/007-first-light)
-  `"007-first-light":{"titulo":"007 First Light - V 1.3.2 / Build 251800","fecha":"2026-11-06T11:12:45Z","tamano":"50.9 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [KovaaK's - V 3.9.13 / Build 26106988](https://ankergames.net/game/kovaak-s)
   `"kovaak-s":{"titulo":"KovaaK's - V 3.9.13 / Build 26106988","fecha":"2026-11-06T07:17:00Z","tamano":"3.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Clustertruck - V 1.1 / Build 20405346](https://ankergames.net/game/clustertruck)
@@ -3080,8 +3098,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"far-cry":{"titulo":"Far Cry - V 1.40 / Build 19042901","fecha":"2026-10-07T00:00:00Z","tamano":"2.9 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Dead Island 2 - V 7.0.0.1244637 / Build 25361614](https://ankergames.net/game/dead-island-2)
   `"dead-island-2":{"titulo":"Dead Island 2 - V 7.0.0.1244637 / Build 25361614","fecha":"2026-10-06T18:08:29Z","tamano":"62 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Big Walk - V 1.6.0 / Build 21719728](https://ankergames.net/game/big-walk)
-  `"big-walk":{"titulo":"Big Walk - V 1.6.0 / Build 21719728","fecha":"2026-10-06T10:40:56Z","tamano":"3.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Far Cry 5 - V 1.016 / Build 11650134](https://ankergames.net/game/far-cry-5)
   `"far-cry-5":{"titulo":"Far Cry 5 - V 1.016 / Build 11650134","fecha":"2026-10-05T16:20:50Z","tamano":"46.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Resident Evil 4 - Build 10112090](https://ankergames.net/game/resident-evil-4)
@@ -3236,8 +3252,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"cultic":{"titulo":"CULTIC - V 2.1.02 / Build 2484","fecha":"2026-09-07T06:19:40Z","tamano":"1.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [METAL GEAR SOLID V THE PHANTOM PAIN - V 1.0.15.4 / Build 558266](https://ankergames.net/game/metal-gear-solid-v-the-phantom-pain)
   `"metal-gear-solid-v-the-phantom-pain":{"titulo":"METAL GEAR SOLID V THE PHANTOM PAIN - V 1.0.15.4 / Build 558266","fecha":"2026-09-06T18:00:38Z","tamano":"26.9 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Hollow Knight - V 1.5.12620 / Build 22529139](https://ankergames.net/game/hollow-knight)
-  `"hollow-knight":{"titulo":"Hollow Knight - V 1.5.12620 / Build 22529139","fecha":"2026-09-06T13:55:32Z","tamano":"1.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Assassin's Creed Unity - V 1.5.0 / Build 1398848](https://ankergames.net/game/assassins-creed-unity)
   `"assassins-creed-unity":{"titulo":"Assassin's Creed Unity - V 1.5.0 / Build 1398848","fecha":"2026-09-05T10:57:05Z","tamano":"40 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Burnout Paradise Remastered - V 1.0.0 / Build 25388694](https://ankergames.net/game/burnout-paradise-remastered)
@@ -3392,8 +3406,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"viscera-cleanup-detail":{"titulo":"Viscera Cleanup Detail - V 1.145 / Build 25191271","fecha":"2026-09-04T11:26:32Z","tamano":"3.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Oddsparks: An Automation Adventure - V 1.0.S31387 / Build 20229486](https://ankergames.net/game/oddsparks-an-automation-adventure)
   `"oddsparks-an-automation-adventure":{"titulo":"Oddsparks: An Automation Adventure - V 1.0.S31387 / Build 20229486","fecha":"2026-09-04T11:23:34Z","tamano":"2.3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Yakuza Kiwami - V 2.13 / Build 4746539](https://ankergames.net/game/yakuza-kiwami)
-  `"yakuza-kiwami":{"titulo":"Yakuza Kiwami - V 2.13 / Build 4746539","fecha":"2026-09-04T11:22:41Z","tamano":"27.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [LEGO The Lord of the Rings - Build 19446222](https://ankergames.net/game/lego-the-lord-of-the-rings)
   `"lego-the-lord-of-the-rings":{"titulo":"LEGO The Lord of the Rings - Build 19446222","fecha":"2026-09-04T11:17:26Z","tamano":"5.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Mortal Kombat Komplete Edition - V 1.06 / Build 22112346](https://ankergames.net/game/mortal-kombat-komplete-edition)
@@ -3556,8 +3568,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"underrail":{"titulo":"UnderRail - V 1.3.1.2 / Build 8245592","fecha":"2026-08-11T00:00:00Z","tamano":"15 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [HYPERCHARGE: Unboxed - V 0.2.4261.1835 / Build 25172482](https://ankergames.net/game/hypercharge-unboxed)
   `"hypercharge-unboxed":{"titulo":"HYPERCHARGE: Unboxed - V 0.2.4261.1835 / Build 25172482","fecha":"2026-08-09T00:00:00Z","tamano":"6.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Raft - V 1.1.01 / Build 22312909](https://ankergames.net/game/raft)
-  `"raft":{"titulo":"Raft - V 1.1.01 / Build 22312909","fecha":"2026-08-08T06:36:05Z","tamano":"3.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Blasphemous 2 - V 3.0.0-CS73341 / Build 24570454](https://ankergames.net/game/blasphemous-2)
   `"blasphemous-2":{"titulo":"Blasphemous 2 - V 3.0.0-CS73341 / Build 24570454","fecha":"2026-08-06T08:13:38Z","tamano":"3.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Devil May Cry 4 - Build 24329835](https://ankergames.net/game/devil-may-cry-4)
@@ -3912,8 +3922,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"shovel-knight-dig":{"titulo":"Shovel Knight Dig - V 2.0.2 / Build 18541268","fecha":"2026-03-17T19:31:42Z","tamano":"0.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [This War of Mine - V 6.0.0 / Build 24280929](https://ankergames.net/game/this-war-of-mine)
   `"this-war-of-mine":{"titulo":"This War of Mine - V 6.0.0 / Build 24280929","fecha":"2026-03-17T19:29:40Z","tamano":"2.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Slime Rancher - V 1.4.4 / Build 25172482](https://ankergames.net/game/slime-rancher)
-  `"slime-rancher":{"titulo":"Slime Rancher - V 1.4.4 / Build 25172482","fecha":"2026-03-17T19:28:45Z","tamano":"0.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Batman Arkham Knight - V 1.999 / Build 3718300](https://ankergames.net/game/batman-arkham-knight)
   `"batman-arkham-knight":{"titulo":"Batman Arkham Knight - V 1.999 / Build 3718300","fecha":"2026-03-17T12:17:10Z","tamano":"64.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [AV Director Life! - V 1.239 / Build 15322445](https://ankergames.net/game/av-director-life)
@@ -3972,8 +3980,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"mr-president":{"titulo":"Mr.President! - Build 1641046","fecha":"2026-03-14T12:41:39Z","tamano":"1.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Max Payne 2 The Fall of Max Payne - Build 14596864](https://ankergames.net/game/max-payne-2-the-fall-of-max-payne)
   `"max-payne-2-the-fall-of-max-payne":{"titulo":"Max Payne 2 The Fall of Max Payne - Build 14596864","fecha":"2026-03-14T12:07:50Z","tamano":"1.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Wolfenstein The New Order - V 1.0.0.2 / Build 23432849](https://ankergames.net/game/wolfenstein-the-new-order)
-  `"wolfenstein-the-new-order":{"titulo":"Wolfenstein The New Order - V 1.0.0.2 / Build 23432849","fecha":"2026-03-14T09:54:43Z","tamano":"41.3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [FINAL FANTASY XIII - Build 463513](https://ankergames.net/game/final-fantasy-xiii)
   `"final-fantasy-xiii":{"titulo":"FINAL FANTASY XIII - Build 463513","fecha":"2026-03-14T09:26:30Z","tamano":"55 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Steins;gate - Build 4434295](https://ankergames.net/game/steins-gate)
@@ -4008,8 +4014,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"crypt-custodian":{"titulo":"Crypt Custodian - V 1.0020 / Build 22055747","fecha":"2026-03-13T16:51:37Z","tamano":"0.3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Fable Anniversary - Build 434572](https://ankergames.net/game/fable-anniversary)
   `"fable-anniversary":{"titulo":"Fable Anniversary - Build 434572","fecha":"2026-03-13T16:39:24Z","tamano":"7.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Taxi Life A City Driving Simulator - V 1.18.30464 / Build 19666656](https://ankergames.net/game/taxi-life-a-city-driving-simulator)
-  `"taxi-life-a-city-driving-simulator":{"titulo":"Taxi Life A City Driving Simulator - V 1.18.30464 / Build 19666656","fecha":"2026-03-13T01:00:00Z","tamano":"3.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Apollo Justice: Ace Attorney Trilogy - Build 13820637](https://ankergames.net/game/apollo-justice-ace-attorney-trilogy)
   `"apollo-justice-ace-attorney-trilogy":{"titulo":"Apollo Justice: Ace Attorney Trilogy - Build 13820637","fecha":"2026-03-12T17:19:21Z","tamano":"15.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [DRAGON QUEST XI S: Echoes of an Elusive Age - Definitive Edition - Build 6291077](https://ankergames.net/game/dragon-quest-xi-s-echoes-of-an-elusive-age-definitive-edition)
@@ -4128,8 +4132,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"alan-wake":{"titulo":"Alan Wake - Build 14596864","fecha":"2026-03-06T11:40:51Z","tamano":"11 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [CRISIS CORE –FINAL FANTASY VII– REUNION - V 1.0.3 / Build 10871899](https://ankergames.net/game/crisis-core-final-fantasy-vii-reunion)
   `"crisis-core-final-fantasy-vii-reunion":{"titulo":"CRISIS CORE –FINAL FANTASY VII– REUNION - V 1.0.3 / Build 10871899","fecha":"2026-03-06T11:39:56Z","tamano":"18 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [The Quarry - V 1.07 / Build 23932716](https://ankergames.net/game/the-quarry)
-  `"the-quarry":{"titulo":"The Quarry - V 1.07 / Build 23932716","fecha":"2026-03-06T11:33:31Z","tamano":"46.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Neon Abyss - V 1.5.3.2 / Build 20190109](https://ankergames.net/game/neon-abyss)
   `"neon-abyss":{"titulo":"Neon Abyss - V 1.5.3.2 / Build 20190109","fecha":"2026-03-06T11:31:30Z","tamano":"0.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Warhammer 40,000 Boltgun - V 1.22.68871.33 / Build 22832378](https://ankergames.net/game/warhammer-40-000-boltgun)
@@ -4150,8 +4152,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"sekiro-shadows-die-twice":{"titulo":"Sekiro Shadows Die Twice - V 1.06 / Build 252091","fecha":"2026-03-05T12:09:19Z","tamano":"13.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Command & Conquer Generals Zero Hour - Build 17435311](https://ankergames.net/game/command-conquer-generals-zero-hour)
   `"command-conquer-generals-zero-hour":{"titulo":"Command & Conquer Generals Zero Hour - Build 17435311","fecha":"2026-03-05T09:32:07Z","tamano":"1.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Resident Evil 2 - Build 11636119](https://ankergames.net/game/resident-evil-2)
-  `"resident-evil-2":{"titulo":"Resident Evil 2 - Build 11636119","fecha":"2026-03-05T09:30:42Z","tamano":"23.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Ghostrunner - V 42507.446 / Build 8505894](https://ankergames.net/game/ghostrunner)
   `"ghostrunner":{"titulo":"Ghostrunner - V 42507.446 / Build 8505894","fecha":"2026-03-05T09:27:08Z","tamano":"16.3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [FINAL FANTASY XVI - V 1.03 / Build 252091](https://ankergames.net/game/final-fantasy-xvi)
