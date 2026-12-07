@@ -1,12 +1,20 @@
 # Juegos pendientes
 
-Fuente: 1253 juegos con enlace. Desactualizados: 1074. Sin enlace: 1049.
+Fuente: 1253 juegos con enlace. Desactualizados: 1073. Sin enlace: 1049.
 
 Para poner al día un juego: abre su página, copia el enlace de descarga,
 y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
 
 ## Con versión antigua en la fuente
 
+- [Wolfenstein: The Old Blood - Build 616161](https://ankergames.net/game/wolfenstein-the-old-blood) — en la fuente: Wolfenstein: The Old Blood – Build: 616161
+  `"wolfenstein-the-old-blood":{"titulo":"Wolfenstein: The Old Blood - Build 616161","fecha":"2026-12-07T08:02:29Z","tamano":"35.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [PAPERHEAD - V 52.1 / Build 26502540](https://ankergames.net/game/paperhead) — en la fuente: PAPERHEAD – V 50.3 / Build 26138042
+  `"paperhead":{"titulo":"PAPERHEAD - V 52.1 / Build 26502540","fecha":"2026-12-07T07:49:09Z","tamano":"4.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [DARK SOULS II: Scholar of the First Sin - V 1.03 / Build 9527516](https://ankergames.net/game/dark-souls-ii-scholar-of-the-first-sin) — en la fuente: DARK SOULS II: Scholar of the First Sin – V 1.03 / Calibration 2.02 / Build 9527516
+  `"dark-souls-ii-scholar-of-the-first-sin":{"titulo":"DARK SOULS II: Scholar of the First Sin - V 1.03 / Build 9527516","fecha":"2026-12-07T06:52:54Z","tamano":"14.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [inZOI - V 0.12.1 / Build 27131123](https://ankergames.net/game/inzoi) — en la fuente: inZOI – V 0.10.0 / Build 25077871
+  `"inzoi":{"titulo":"inZOI - V 0.12.1 / Build 27131123","fecha":"2026-12-07T05:42:09Z","tamano":"37.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Car Dealer Simulator - V 0.1.0.0 5272 / Build 27144288](https://ankergames.net/game/car-dealer-simulator) — en la fuente: Car Dealer Simulator – V 0.1.0.0 5272 / Build 25230911
   `"car-dealer-simulator":{"titulo":"Car Dealer Simulator - V 0.1.0.0 5272 / Build 27144288","fecha":"2026-12-06T20:40:35Z","tamano":"19.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Bus Simulator 27 - V 1.22 / Build 27117554](https://ankergames.net/game/bus-simulator-27) — en la fuente: Bus Simulator 27 – V 1.16.53916 / Build 25494539 + Co-Op
@@ -713,8 +721,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"ratopia":{"titulo":"Ratopia - V v0.1513 / Build 24833229","fecha":"2026-11-14T10:31:15Z","tamano":"0.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Vertigo 2 - Build 25563629](https://ankergames.net/game/vertigo-2) — en la fuente: Vertigo 2 – Build 18834702
   `"vertigo-2":{"titulo":"Vertigo 2 - Build 25563629","fecha":"2026-11-14T10:31:15Z","tamano":"6.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [PAPERHEAD - V 52.1 / Build 11514315](https://ankergames.net/game/paperhead) — en la fuente: PAPERHEAD – V 50.3 / Build 26138042
-  `"paperhead":{"titulo":"PAPERHEAD - V 52.1 / Build 11514315","fecha":"2026-11-14T10:31:14Z","tamano":"4.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Pikuniku - V 1.0.5 / Build 21719728](https://ankergames.net/game/pikuniku) — en la fuente: Pikuniku – V 1.0.5 / Build 3541072
   `"pikuniku":{"titulo":"Pikuniku - V 1.0.5 / Build 21719728","fecha":"2026-11-14T10:31:14Z","tamano":"0.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Recycling Center Simulator - Build 22253344](https://ankergames.net/game/recycling-center-simulator) — en la fuente: Recycling Center Simulator – 1.5.7 / Build 17950647
@@ -1089,8 +1095,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"hero-siege":{"titulo":"Hero Siege - V 7.0.14 / Build 587886","fecha":"2026-10-31T06:55:17Z","tamano":"3.5 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Tainted Grail: The Fall of Avalon - V 1.31 / Build 26162923](https://ankergames.net/game/tainted-grail-the-fall-of-avalon) — en la fuente: Tainted Grail: The Fall of Avalon – V 1.25 / Build 24246014
   `"tainted-grail-the-fall-of-avalon":{"titulo":"Tainted Grail: The Fall of Avalon - V 1.31 / Build 26162923","fecha":"2026-10-31T06:31:03Z","tamano":"25.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [inZOI - V 0.11.2 / Build 23757919](https://ankergames.net/game/inzoi) — en la fuente: inZOI – V 0.10.0 / Build 25077871
-  `"inzoi":{"titulo":"inZOI - V 0.11.2 / Build 23757919","fecha":"2026-10-31T05:24:00Z","tamano":"35.4 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [DRAGON BALL XENOVERSE 2 - V 1.27.00 / Build 22112346](https://ankergames.net/game/dragon-ball-xenoverse-2) — en la fuente: DRAGON BALL XENOVERSE 2 – V 1.24.03 + Co-Op
   `"dragon-ball-xenoverse-2":{"titulo":"DRAGON BALL XENOVERSE 2 - V 1.27.00 / Build 22112346","fecha":"2026-10-30T17:05:47Z","tamano":"35.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [MineMogul - V 0.4.0.10 / Build 25982825](https://ankergames.net/game/minemogul) — en la fuente: MineMogul – V 0.3.0.8 / Build 23838561
@@ -1595,8 +1599,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"metal-gear-solid-snake-eater":{"titulo":"METAL GEAR SOLID Δ: SNAKE EATER - V 1.2.4 / Build 558266","fecha":"2026-09-03T12:57:03Z","tamano":"107 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Gears of War: Reloaded - V 1.0.1.3816947 / Build 20087529](https://ankergames.net/game/gears-of-war-reloaded) — en la fuente: Gears of War: Reloaded – v1.0.1.3816947 / Build 20087529
   `"gears-of-war-reloaded":{"titulo":"Gears of War: Reloaded - V 1.0.1.3816947 / Build 20087529","fecha":"2026-09-03T12:56:48Z","tamano":"60.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [DARK SOULS II: Scholar of the First Sin - V 1.03 / Build 9527516](https://ankergames.net/game/dark-souls-ii-scholar-of-the-first-sin) — en la fuente: DARK SOULS II: Scholar of the First Sin – V 1.03 / Calibration 2.02 / Build 9527516
-  `"dark-souls-ii-scholar-of-the-first-sin":{"titulo":"DARK SOULS II: Scholar of the First Sin - V 1.03 / Build 9527516","fecha":"2026-09-03T12:56:33Z","tamano":"14.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Daemon X Machina: Titanic Scion - V 1.2.2 / Build 6407476](https://ankergames.net/game/daemon-x-machina-titanic-scion) — en la fuente: Daemon X Machina: Titanic Scion – v 1.2.2 / Build 21187541
   `"daemon-x-machina-titanic-scion":{"titulo":"Daemon X Machina: Titanic Scion - V 1.2.2 / Build 6407476","fecha":"2026-09-03T12:56:19Z","tamano":"26.3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [LEGO Star Wars III - The Clone Wars - Build 19308](https://ankergames.net/game/lego-star-wars-iii-the-clone-wars) — en la fuente: LEGO Star Wars III – Build 19308
@@ -1661,8 +1663,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"servant-of-the-lake":{"titulo":"Servant of the Lake - V 1.6.3.W / Build 24625223","fecha":"2026-09-02T06:55:21Z","tamano":"0.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Kerbal Space Program - V 1.12.5 / Build 25271654](https://ankergames.net/game/kerbal-space-program) — en la fuente: Kerbal Space Program – V 1.12.5 / Build 10132464
   `"kerbal-space-program":{"titulo":"Kerbal Space Program - V 1.12.5 / Build 25271654","fecha":"2026-08-30T15:36:09Z","tamano":"2.5 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Hollow Knight: Silksong - V 1.0.30000 / Build 1398848](https://ankergames.net/game/hollow-knight-silksong) — en la fuente: Hollow Knight: Silksong – V 1.0.30000 / Build 22479045
-  `"hollow-knight-silksong":{"titulo":"Hollow Knight: Silksong - V 1.0.30000 / Build 1398848","fecha":"2026-08-30T14:53:40Z","tamano":"4.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Five Nights at Freddy's - V 1.132 / Build 25057748](https://ankergames.net/game/five-nights-at-freddy-s) — en la fuente: Five Nights at Freddy's – V 1.132 / Build 808996
   `"five-nights-at-freddy-s":{"titulo":"Five Nights at Freddy's - V 1.132 / Build 25057748","fecha":"2026-08-30T14:53:39Z","tamano":"0.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Beholder - V 1.7.58.12895 / Build 16676388](https://ankergames.net/game/beholder) — en la fuente: Beholder – V 1.7.58.12895 / Build 16676366
@@ -2087,8 +2087,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"kerbal-space-program-2":{"titulo":"Kerbal Space Program 2 - V 0.2.2.0.32913 / Build 25191271","fecha":"2026-03-06T08:21:58Z","tamano":"14.5 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Potion Craft: Alchemist Simulator - V 2.0.2.0 / Build 23259279](https://ankergames.net/game/potion-craft-alchemist-simulator) — en la fuente: Potion Craft: Alchemist Simulator – V 2.0.2.0 / Build 18969694
   `"potion-craft-alchemist-simulator":{"titulo":"Potion Craft: Alchemist Simulator - V 2.0.2.0 / Build 23259279","fecha":"2026-03-06T08:06:45Z","tamano":"1.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Wolfenstein: The Old Blood - Build 616161](https://ankergames.net/game/wolfenstein-the-old-blood) — en la fuente: Wolfenstein: The Old Blood – Build: 616161
-  `"wolfenstein-the-old-blood":{"titulo":"Wolfenstein: The Old Blood - Build 616161","fecha":"2026-03-06T02:00:00Z","tamano":"35.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [God of War Ragnarök - V 1.0.668.5700 / Build 18979360](https://ankergames.net/game/god-of-war-ragnarok) — en la fuente: God of War Ragnarök V 1.0.622.6666 / Patch 7 – V 1.0.622.6666
   `"god-of-war-ragnarok":{"titulo":"God of War Ragnarök - V 1.0.668.5700 / Build 18979360","fecha":"2026-03-05T12:38:58Z","tamano":"113 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Ninja Gaiden 4 - V 1.0.4.0 / Build 19788432](https://ankergames.net/game/ninja-gaiden-4) — en la fuente: Ninja Gaiden 4 – v1.0.2.0 / Build 20572865
@@ -2158,6 +2156,10 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
 
 ## Sin enlace en la fuente
 
+- [ELDEN RING NIGHTREIGN - V 1.03.3 / Build 22818764](https://ankergames.net/game/elden-ring-nightreign)
+  `"elden-ring-nightreign":{"titulo":"ELDEN RING NIGHTREIGN - V 1.03.3 / Build 22818764","fecha":"2026-12-07T06:57:30Z","tamano":"26.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Lossless Scaling - V 3.2.2 / Build 19655272](https://ankergames.net/game/lossless-scaling)
+  `"lossless-scaling":{"titulo":"Lossless Scaling - V 3.2.2 / Build 19655272","fecha":"2026-12-07T05:38:14Z","tamano":"0.2 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [The Witch's Bakery - Build 27141429](https://ankergames.net/game/the-witchs-bakery)
   `"the-witchs-bakery":{"titulo":"The Witch's Bakery - Build 27141429","fecha":"2026-12-06T18:13:53Z","tamano":"2.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Pronoun Palace - V 1.3.6 / Build 27174826](https://ankergames.net/game/pronoun-palace)
@@ -2638,12 +2640,8 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"counter-strike-source":{"titulo":"Counter-Strike: Source - Build 25338318","fecha":"2026-11-14T10:31:17Z","tamano":"2.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [DARK SOULS: REMASTERED - V 1.03.1 / Build 252091](https://ankergames.net/game/dark-souls-remastered)
   `"dark-souls-remastered":{"titulo":"DARK SOULS: REMASTERED - V 1.03.1 / Build 252091","fecha":"2026-11-14T10:31:17Z","tamano":"6.9 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [ELDEN RING NIGHTREIGN - V 1.03.3 / Build 22818764](https://ankergames.net/game/elden-ring-nightreign)
-  `"elden-ring-nightreign":{"titulo":"ELDEN RING NIGHTREIGN - V 1.03.3 / Build 22818764","fecha":"2026-11-14T10:31:17Z","tamano":"26.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Gang Beasts - V 1.28 / Build 26437602](https://ankergames.net/game/gang-beasts)
   `"gang-beasts":{"titulo":"Gang Beasts - V 1.28 / Build 26437602","fecha":"2026-11-14T10:31:17Z","tamano":"0.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Lossless Scaling - V 3.2.2 / Build 26485918](https://ankergames.net/game/lossless-scaling)
-  `"lossless-scaling":{"titulo":"Lossless Scaling - V 3.2.2 / Build 26485918","fecha":"2026-11-14T10:31:17Z","tamano":"0.3 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Mafia II - V 1.0 / Build 459558](https://ankergames.net/game/mafia-ii)
   `"mafia-ii":{"titulo":"Mafia II - V 1.0 / Build 459558","fecha":"2026-11-14T10:31:17Z","tamano":"12.4 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Mortal Kombat 11 - Build 22112346](https://ankergames.net/game/mortal-kombat-11)
