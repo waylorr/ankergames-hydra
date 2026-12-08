@@ -819,6 +819,11 @@
   "titulo": "Battlefield 1 - Build 3653",
   "tamano": "50 GB"
  },
+ "battlefield-3": {
+  "lastmod": "2026-12-08T01:30:00Z",
+  "titulo": "Battlefield 3 - V 1.4.0 / Build 10352044",
+  "tamano": "13.9 GB"
+ },
  "battlefield-4-2": {
   "lastmod": "2026-11-14T10:31:06Z",
   "titulo": "Battlefield 4 - V 179547 / Build 3653",
@@ -1405,9 +1410,9 @@
   "tamano": "14 GB"
  },
  "call-of-duty-modern-warfare-4": {
-  "lastmod": "2026-11-13T06:23:10Z",
+  "lastmod": "2026-12-08T06:59:05Z",
   "titulo": "Call of Duty: Modern Warfare 4 - Build 25909941",
-  "tamano": "71.5 GB"
+  "tamano": "71.3 GB"
  },
  "call-of-duty-modern-warfare-ii": {
   "lastmod": "2026-10-30T11:05:26Z",
@@ -3215,9 +3220,9 @@
   "tamano": "1.2 GB"
  },
  "esports-manager-2026": {
-  "lastmod": "2026-10-18T11:16:28Z",
-  "titulo": "Esports Manager 2026 - V 1.1.4.1 / Build 25381668",
-  "tamano": "2.7 GB"
+  "lastmod": "2026-12-08T06:13:45Z",
+  "titulo": "Esports Manager 2026 - V 1.1.4.1 / Build 26012398",
+  "tamano": "2.4 GB"
  },
  "eternal-evil": {
   "lastmod": "2026-05-29T20:37:31Z",
@@ -6735,9 +6740,9 @@
   "tamano": "61.6 GB"
  },
  "ninja-gaiden-ragebound": {
-  "lastmod": "2026-02-28T01:00:00Z",
-  "titulo": "NINJA GAIDEN: Ragebound - V cs37895 / Build 23920604",
-  "tamano": "2.6 GB"
+  "lastmod": "2026-12-08T06:56:04Z",
+  "titulo": "NINJA GAIDEN: Ragebound - V CS37895 / Build 20437004",
+  "tamano": "0.8 GB"
  },
  "ninja-gaiden-s-ninja-gaiden-master-collection": {
   "lastmod": "2026-06-09T18:15:27Z",
@@ -7305,7 +7310,7 @@
   "tamano": "23.9 GB"
  },
  "phantom-blade-zero": {
-  "lastmod": "2026-12-07T11:43:09Z",
+  "lastmod": "2026-12-08T06:40:11Z",
   "titulo": "Phantom Blade Zero - Build 26367565",
   "tamano": "139 GB"
  },
@@ -7330,8 +7335,8 @@
   "tamano": "0.1 GB"
  },
  "pico-park-2": {
-  "lastmod": "2026-06-06T11:15:19Z",
-  "titulo": "PICO PARK 2 - V 1.16 / Build 20704864",
+  "lastmod": "2026-12-08T06:48:06Z",
+  "titulo": "PICO PARK 2 - V 1.16 / Build 20063641",
   "tamano": "0.1 GB"
  },
  "pikuniku": {
@@ -7610,7 +7615,7 @@
   "tamano": "8 GB"
  },
  "prototype-2": {
-  "lastmod": "2026-04-03T07:27:58Z",
+  "lastmod": "2026-12-08T06:32:07Z",
   "titulo": "Prototype 2 - Build 19788008",
   "tamano": "15.9 GB"
  },
@@ -7630,9 +7635,9 @@
   "tamano": "3.7 GB"
  },
  "pummel-party": {
-  "lastmod": "2026-03-19T13:06:12Z",
-  "titulo": "Pummel Party - V 1.14.1k / Build 25296006",
-  "tamano": "1.3 GB"
+  "lastmod": "2026-12-08T06:34:09Z",
+  "titulo": "Pummel Party - V 1.14.1k / Build 20246854",
+  "tamano": "1.5 GB"
  },
  "quadrillion-carrots": {
   "lastmod": "2026-12-06T17:56:54Z",
@@ -7835,7 +7840,7 @@
   "tamano": "25.4 GB"
  },
  "resident-evil-2-1998": {
-  "lastmod": "2026-05-07T00:30:00Z",
+  "lastmod": "2026-12-08T07:40:41Z",
   "titulo": "Resident Evil 2 (1998) - Build 21744144",
   "tamano": "0.8 GB"
  },
