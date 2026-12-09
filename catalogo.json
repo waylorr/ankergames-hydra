@@ -3049,6 +3049,11 @@
   "titulo": "Easy Delivery Co. - V 2.0 / Build 25771980",
   "tamano": "0.6 GB"
  },
+ "easy-red-2": {
+  "lastmod": "2026-12-09T02:30:00Z",
+  "titulo": "Easy Red 2 - V 2.1.1 / Build 26375879",
+  "tamano": "9.8 GB"
+ },
  "echoes-of-mystralia": {
   "lastmod": "2026-12-05T08:43:30Z",
   "titulo": "Echoes of Mystralia - Build 27153490",
@@ -6099,6 +6104,11 @@
   "titulo": "Megastore Simulator - V 0.8.7 / Build 27151935",
   "tamano": "3.2 GB"
  },
+ "megaton-rainfall": {
+  "lastmod": "2026-12-09T01:30:00Z",
+  "titulo": "Megaton Rainfall - Build 4125944",
+  "tamano": "0.8 GB"
+ },
  "meltopia": {
   "lastmod": "2026-09-29T11:53:19Z",
   "titulo": "Meltopia - V 01.02.00 / Build 23088473",
@@ -6740,9 +6750,9 @@
   "tamano": "78.4 GB"
  },
  "ninja-gaiden-4": {
-  "lastmod": "2026-03-05T11:47:44Z",
-  "titulo": "Ninja Gaiden 4 - V 1.0.4.0 / Build 19788432",
-  "tamano": "61.6 GB"
+  "lastmod": "2026-12-09T05:41:28Z",
+  "titulo": "Ninja Gaiden 4 - V 1.0.4.0 / Build 22187166",
+  "tamano": "61.4 GB"
  },
  "ninja-gaiden-ragebound": {
   "lastmod": "2026-12-08T06:56:04Z",
@@ -8133,6 +8143,11 @@
   "lastmod": "2026-03-11T11:59:19Z",
   "titulo": "ROUTINE - V R.2.2.0.0 / Build 11904663",
   "tamano": "9.8 GB"
+ },
+ "rpg-maker-mz": {
+  "lastmod": "2026-12-09T01:00:00Z",
+  "titulo": "RPG Maker MZ - V 1.10.0 / Build 21613172",
+  "tamano": "1.0 GB"
  },
  "rubinite": {
   "lastmod": "2026-11-18T09:22:27Z",

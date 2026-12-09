@@ -1,12 +1,14 @@
 # Juegos pendientes
 
-Fuente: 1255 juegos con enlace. Desactualizados: 1071. Sin enlace: 1050.
+Fuente: 1255 juegos con enlace. Desactualizados: 1071. Sin enlace: 1053.
 
 Para poner al día un juego: abre su página, copia el enlace de descarga,
 y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
 
 ## Con versión antigua en la fuente
 
+- [Ninja Gaiden 4 - V 1.0.4.0 / Build 22187166](https://ankergames.net/game/ninja-gaiden-4) — en la fuente: Ninja Gaiden 4 – v1.0.2.0 / Build 20572865
+  `"ninja-gaiden-4":{"titulo":"Ninja Gaiden 4 - V 1.0.4.0 / Build 22187166","fecha":"2026-12-09T05:41:28Z","tamano":"61.4 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Drug Dealer Simulator - Build 21247724](https://ankergames.net/game/drug-dealer-simulator) — en la fuente: Drug Dealer Simulator – V 1.2.19 / Build 21247724
   `"drug-dealer-simulator":{"titulo":"Drug Dealer Simulator - Build 21247724","fecha":"2026-12-08T13:41:04Z","tamano":"10.7 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [METAL GEAR SOLID: Master Collection Version - V 3.0.0 / Build 20872173](https://ankergames.net/game/metal-gear-solid-master-collection-version) — en la fuente: METAL GEAR SOLID – V 1.5.0 / Build 13569795
@@ -2091,8 +2093,6 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
   `"potion-craft-alchemist-simulator":{"titulo":"Potion Craft: Alchemist Simulator - V 2.0.2.0 / Build 23259279","fecha":"2026-03-06T08:06:45Z","tamano":"1.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [God of War Ragnarök - V 1.0.668.5700 / Build 18979360](https://ankergames.net/game/god-of-war-ragnarok) — en la fuente: God of War Ragnarök V 1.0.622.6666 / Patch 7 – V 1.0.622.6666
   `"god-of-war-ragnarok":{"titulo":"God of War Ragnarök - V 1.0.668.5700 / Build 18979360","fecha":"2026-03-05T12:38:58Z","tamano":"113 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
-- [Ninja Gaiden 4 - V 1.0.4.0 / Build 19788432](https://ankergames.net/game/ninja-gaiden-4) — en la fuente: Ninja Gaiden 4 – v1.0.2.0 / Build 20572865
-  `"ninja-gaiden-4":{"titulo":"Ninja Gaiden 4 - V 1.0.4.0 / Build 19788432","fecha":"2026-03-05T11:47:44Z","tamano":"61.6 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [DRAGON QUEST III HD-2D Remake - V 1.2.1.0 / Build 23514637](https://ankergames.net/game/dragon-quest-iii-hd-2d-remake) — en la fuente: DRAGON QUEST III HD – V 1.2.1.0 / Build 19495987
   `"dragon-quest-iii-hd-2d-remake":{"titulo":"DRAGON QUEST III HD-2D Remake - V 1.2.1.0 / Build 23514637","fecha":"2026-03-05T07:51:43Z","tamano":"14.9 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [My Summer Car - V 250908-04 / Build 25172482](https://ankergames.net/game/my-summer-car) — en la fuente: My Summer Car – V 250908-02 / Build 19901765
@@ -2152,6 +2152,12 @@ y pega su línea en `enlaces.json` cambiando PEGA_AQUI_EL_ENLACE por el enlace.
 
 ## Sin enlace en la fuente
 
+- [Easy Red 2 - V 2.1.1 / Build 26375879](https://ankergames.net/game/easy-red-2)
+  `"easy-red-2":{"titulo":"Easy Red 2 - V 2.1.1 / Build 26375879","fecha":"2026-12-09T02:30:00Z","tamano":"9.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [Megaton Rainfall - Build 4125944](https://ankergames.net/game/megaton-rainfall)
+  `"megaton-rainfall":{"titulo":"Megaton Rainfall - Build 4125944","fecha":"2026-12-09T01:30:00Z","tamano":"0.8 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
+- [RPG Maker MZ - V 1.10.0 / Build 21613172](https://ankergames.net/game/rpg-maker-mz)
+  `"rpg-maker-mz":{"titulo":"RPG Maker MZ - V 1.10.0 / Build 21613172","fecha":"2026-12-09T01:00:00Z","tamano":"1.0 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [Drunken Goddess Reflux - V 1.0.0 / Build 27229662](https://ankergames.net/game/drunken-goddess-reflux)
   `"drunken-goddess-reflux":{"titulo":"Drunken Goddess Reflux - V 1.0.0 / Build 27229662","fecha":"2026-12-08T20:22:14Z","tamano":"1.1 GB","enlaces":["PEGA_AQUI_EL_ENLACE"]}`
 - [God of War III Remastered - V 1.02 / Build 26367565](https://ankergames.net/game/god-of-war-iii-remastered)
